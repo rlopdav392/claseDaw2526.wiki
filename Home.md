@@ -58,7 +58,7 @@
 
 ## Revisión (checkpoint): 
 
-- Se definirán unas fechas para las revisiones, cada 15 días o semanales, vosotros me decís,...
+- Cada 15 días o semanales, vosotros me decís,...
 
 ## Entrega de proyecto: 
 
@@ -82,5 +82,5 @@
 
 ## Exposiciones: 
 
-* Se definirá una fecha para las exposiciones, con un tiempo máximo de 15 minutos para la misma.
+- Tiempo máximo de 10 minutos para la misma.
 
