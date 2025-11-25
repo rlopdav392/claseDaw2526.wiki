@@ -13,7 +13,7 @@
      - Ejemplos: página de inicio, contacto, información legal, política de privacidad.
 
   3. Vistas dinámicas:
-     - Páginas que muestren información proveniente del backend.
+     - Páginas que muestren información proveniente del backend y que contenga diferentes filtrados y paginación si es el caso.
      - Ejemplos: listados de productos, reservas, citas, proyectos, tareas, historiales de clientes.
 
   4. Vistas CRUD (CRUD = Crear, Leer, Actualizar y Eliminar registros):
