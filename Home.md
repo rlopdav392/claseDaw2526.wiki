@@ -82,5 +82,5 @@
 
 ## Exposiciones: 
 
-> Se definirá una fecha para las exposiciones, con un tiempo máximo de 15 minutos para la misma.
+* Se definirá una fecha para las exposiciones, con un tiempo máximo de 15 minutos para la misma.
 
