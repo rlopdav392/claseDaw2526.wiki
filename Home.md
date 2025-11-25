@@ -31,7 +31,7 @@
  1. Tema prototipado:se ha de implementar un prototipo,con que sea en fidelidad alta es suficiente, y con que tenga interacciones entre las diferentes vistas es suficiente.
  2. Tema maquetación CSS: se puede usar tanto css, como sass, como tailwind con librerias de componentes como shadcn, total libertad.
  3. Tema lógica frontend: La aplicación ha de estar implementada en alguna tecnología frontend como react, angular, vue,... , total libertad.
- 4. Tema lógica backend: tengo que pregunta si es posible usar cualquier como nodejs de next o hay que usar si o si laravel..
+ 4. Tema lógica backend: tengo que preguntar si es posible usar cualquiera como nodejs de next o hay que usar si o si laravel..
  5. Tema base de datos: se ha de usar una base de datos relacional, por ejemplo postegresql (supabase) con prisma como ORM
  5. Tema despliegue: pues no vale, vercel, ha de ser un docker que vosotros tengáis que configurar.
  
@@ -66,7 +66,7 @@ Este apartado irá actualizándose durante todo el ciclo de vida del proyecto, m
            > Fetching data: tanto las vistas dinámicas como las vistas crud necesarias para el mantenimiento de las dinámicas, van siempre a base de datos para obtener la información, para filtrarla, para editarla,... para estar siempre actualizados,...
            > Actualización en tiempo real de la base de datos: si se ha hecho uso de websockets o alguna otra tecnología como listeners, pero crea que en base de datos relacionales, pues no se si hay ese mecanismo, pero quizás hay algo parecido,..
            > Autenticación: como se ha llevado la autenticación, con creación de token desde backend y su gestión desde frontend en localstorage y en contexto
-           > Gestión de imágenes: cómo gestionás las imágenes, si usáis un cloud para ello o las almacenáis directamente en la base de datos
+           > Gestión de imágenes: cómo gestionáis las imágenes, si usáis un cloud para ello o las almacenáis directamente en la base de datos
   5. Bitacora del proyecto: Aquí se ha de documentar el proceso, no el resultado, todas las incidencias que se han ido encontrado, como se han solucionado, o sino se han solucionado pues como se ha quedado la cosa, así como también hay que documentar como se ha llevado a cabo la planificación y seguimiento del proyecto, si se ha hecho usado de algún aplicativo para la gestión de proyectos como jira con su metodología agil, y si se han ido cumpliendo los plazos preplanificados.
  6. Mejoras / propuestas en una nueva versión a futuro: Dejarlo abierto a nuevas funcionalidades pues como pasa en las películas...
  7. Bibliografía: enlaces a documentación oficial de las tecnologías usadas
