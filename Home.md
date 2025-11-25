@@ -36,7 +36,7 @@
 * **Tecnologías:**
 
   1. Tema prototipado: se ha de implementar un prototipo, con que sea en fidelidad alta es suficiente, y con que tenga interacciones entre las diferentes vistas es suficiente.
-  2. Tema maquetación CSS: se puede usar tanto CSS, como SASS, como Tailwind con librerías de componentes como shadcn, total libertad.
+  2. Tema maquetación CSS: se puede usar tanto CSS, como SASS, como Tailwind con librerías de componentes como shadcn, total libertad. Ha de ser responsive (media querys) y accesible (rem, contraste frente/fondo, alt,..)
   3. Tema lógica frontend: la aplicación ha de estar implementada en alguna tecnología frontend como React, Angular, Vue..., total libertad.
   4. Tema lógica backend: tengo que preguntar si es posible usar cualquiera como Node.js de Next o hay que usar sí o sí Laravel..
   5. Tema base de datos: se ha de usar una base de datos relacional, por ejemplo PostgreSQL (Supabase) con Prisma como ORM
