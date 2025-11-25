@@ -40,7 +40,7 @@
   3. Tema lógica frontend: la aplicación ha de estar implementada en alguna tecnología frontend como React, Angular, Vue..., total libertad.
   4. Tema lógica backend: tengo que preguntar si es posible usar cualquiera como Node.js de Next o hay que usar sí o sí Laravel..
   5. Tema base de datos: se ha de usar una base de datos relacional, por ejemplo PostgreSQL (Supabase) con Prisma como ORM
-  6. Tema despliegue: pues no vale Vercel, ha de ser un Docker que vosotros tengáis que configurar.
+  6. Tema despliegue: pues no vale Vercel, ha de ser Docker que vosotros tengáis que configurar.
 
 ## Anteproyecto:  
 
