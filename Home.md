@@ -61,7 +61,9 @@
 - Cada 15 días o semanales, vosotros me decís,...
 
 
-[## Testing (opcional)](https://github.com/rlopdav392/claseDaw2526/wiki/Embelleciendo-nuestro-proyecto#testing)
+## Testing (opcional):
+
+[Ir a la sección de Testing](https://github.com/rlopdav392/claseDaw2526/wiki/Embelleciendo-nuestro-proyecto#testing)
 
 Podéis lanzar diferentes pruebas durante el ciclo de vida de vuestro proyecto:
 * Pruebas unitarias con Jest complementado con React Testing Library (ya que Jest no sabe de DOM) => para testar una función, un hook, un componente aislado.
