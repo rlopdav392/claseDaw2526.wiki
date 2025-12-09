@@ -60,40 +60,6 @@
 
 - Cada 15 días o semanales, vosotros me decís,...
 
-## Websocket(opcional):
-
-* En bases de datos NoSQL podemos tener listeners que permiten actualizar la UI automáticamente cuando cambian los datos.
-* En bases de datos relacionales, esto no ocurre de forma nativa. 
-
-Por ejemplo, supongamos que un admin inserta un nuevo producto en un CRUD del panel de administración. Si en ese momento hay 50 usuarios viendo el catálogo de productos:
-
-* Con una base de datos NoSQL, gracias a los listeners, sí podrían ver los cambios inmediatamente.
-* Con una base de datos relacional, no se actualizarán automáticamente sin algún mecanismo adicional.
-
-**Solución con WebSockets**
-* Se puede usar WebSockets para enviar cambios en tiempo real a los usuarios. Cada usuario mantiene un canal abierto.
-* Problema: si hay 5000 usuarios, habría 5000 canales abiertos → no escalable.
-
-Para mejorar la escalabilidad, pues tenemos que reducir canales, para ello:
-
-**Propuesta escalable con websocket: Sistema híbrido escalable**
-* abrir suscripciones solo para cambios relevantes, por ejemplo: cambio de precio o de stock
-* Notificar solo a usuarios interesados, por ejemplo: Solo a los que están viendo el detalle del producto cuyo stock o precio cambió
-
-Para mejorar escalabilidad, no solo tenemos que reducir canales, sino que tenemos que quitarle al backend toda esa procesamiento de canales, el backend no ha de ser el que establezca la conexión con 5000 canales con los clientes ni enviar manualmente los mensajes a cada uno. En su lugar, vamos a poner un intermediario (broker) a realizar esas gestiones, este señor se encargará de gestionar todo el tráfico, distribuyendo los eventos solo a los clientes suscritos, de forma eficiente y controlada. Para ello, usaremos el siguiente patrón:
-
-**Patrón escalable con websocket: publisher → broker → subscriber, donde:
-* El backend publica el evento de cambio, es decir, avisa al broker que algo ha cambiado (ej. stock o precio de un producto). 
-* El broker (ej. Redis) distribuye el evento solo a los clientes suscritos
-* Los clientes suscritos actualizan la UI automáticamente
-
-
-**Ejemplo**
-* Admin edita el stock o precio del producto con código 123.
-* El backend publica un evento al broker (por ejemplo, Redis).
-* El broker distribuye el evento solo a los clientes que están viendo los detalles del producto 123.
-* Esos clientes actualizan la UI en tiempo real.
-
 
 ## Testing (opcional):
 
