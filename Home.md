@@ -62,9 +62,9 @@
 
 ## Testing (opcional):
 
-Podéis hacer pruebas durante el ciclo de vida de vuestro proyecto de diferentes pruebas:
-* pruebas unitarias con Jest con React Testing Library => para testar una función, un hook, un componente aislado.
-* pruebas de integración con Jest con React Testing Library => para probar la integración de varios componentes. Por ejemplo: interacción entre un componente y el context api.
+Podéis lanzar diferentes pruebas durante el ciclo de vida de vuestro proyecto:
+* Pruebas unitarias con Jest complementado con React Testing Library (ya que Jest no sabe de DOM) => para testar una función, un hook, un componente aislado.
+* Pruebas de integración con Jest complementado con React Testing Library => para probar la integración de varios componentes. Por ejemplo: interacción entre un componente y el context api.
 * pruebas E2E (end-to-end) con Cypress => para probar un flujo completo. Por ejemplo: el flujo de meter un producto en un carrito, el flujo de logearse, el flujo de registrase,...
 
 ## Entrega de proyecto: 
