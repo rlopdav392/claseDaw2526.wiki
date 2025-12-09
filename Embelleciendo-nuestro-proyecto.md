@@ -5,7 +5,7 @@ Podemos ampliar/embellecer nuestro proyecto, usando nuevas tecnologías, que nos
 * IA
 * React Native: Pasar unas vistas a la versión mobile, por ejemplo a react native
 
-## Websocket:
+## Websocket
 
 * En bases de datos NoSQL podemos tener listeners que permiten actualizar la UI automáticamente cuando cambian los datos.
 * En bases de datos relacionales, esto no ocurre de forma nativa. 
@@ -40,7 +40,7 @@ Para mejorar escalabilidad, no solo tenemos que reducir canales, sino que tenemo
 * Esos clientes actualizan la UI en tiempo real.
 
 
-## Testing:
+## Testing
 
 Podéis lanzar diferentes pruebas durante el ciclo de vida de vuestro proyecto:
 * Pruebas unitarias con Jest complementado con React Testing Library (ya que Jest no sabe de DOM) => para testar una función, un hook, un componente aislado.
