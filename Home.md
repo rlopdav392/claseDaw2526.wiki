@@ -60,6 +60,36 @@
 
 - Cada 15 días o semanales, vosotros me decís,...
 
+## Websocket(opcional):
+
+En bases de datos NoSQL podemos tener listeners que permiten actualizar la UI automáticamente cuando cambian los datos.
+En bases de datos relacionales, esto no ocurre de forma nativa. Por ejemplo: 
+Supongamos que un admin inserta un nuevo producto en un CRUD del panel de administración. Si en ese momento hay 50 usuarios viendo el catálogo de productos:
+* Con una base de datos NoSQL, gracias a los listeners, sí podrían ver los cambios inmediatamente.
+* Con una base de datos relacional, no se actualizarán automáticamente sin algún mecanismo adicional.
+
+**Solución con WebSockets**
+Se puede usar WebSockets para enviar cambios en tiempo real a los usuarios. Cada usuario mantiene un canal abierto.
+Problema: si hay 5000 usuarios, habría 5000 canales abiertos → no escalable.
+
+**Propuesta escalable con websocket: Sistema híbrido escalable**
+Para mejorar la escalabilidad, pues tenemos que reducir canales, para ello:
+* abrir suscripciones solo para cambios relevantes, por ejemplo: cambio de precio o de stock
+* Notificar solo a usuarios interesados, por ejemplo: Solo a los que están viendo el detalle del producto cuyo stock o precio cambió
+
+**Patrón escalable con websocket: publisher → broker → subscriber, donde:
+* El backend publica el evento de cambio, es decir, avisa al broker que algo ha cambiado (ej. stock o precio de un producto). 
+* El broker (ej. Redis) distribuye el evento solo a los clientes suscritos
+* Los clientes suscritos actualizan la UI automáticamente
+Esto es mucho más escalable, porque el backend ya no necesita mantener 5000 canales abiertos con los clientes ni enviar manualmente los mensajes a cada uno. En su lugar, el broker se encarga de gestionar todo el tráfico, distribuyendo los eventos solo a los clientes suscritos, de forma eficiente y controlada.
+
+**Ejemplo**
+* Admin edita el stock o precio del producto con código 123.
+* El backend publica un evento al broker (por ejemplo, Redis).
+* El broker distribuye el evento solo a los clientes que están viendo los detalles del producto 123.
+* Esos clientes actualizan la UI en tiempo real.
+
+
 ## Testing (opcional):
 
 Podéis lanzar diferentes pruebas durante el ciclo de vida de vuestro proyecto:
