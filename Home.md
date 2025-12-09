@@ -5,7 +5,7 @@
 * **Funcionalidades** - La aplicación desarrollada debe incluir los siguientes elementos:
 
   1. Autenticación y roles:
-     - Debe existir un sistema de login y registro de usuarios.
+     - Debe existir un sistema de login y registro de usuarios.Importante hacer validación de formularios.
      - Diferentes roles (por ejemplo: Admin, Usuario, Cliente, Empleado) con vistas y funcionalidades restringidas según rol.
 
   2. Vistas estáticas:
@@ -38,9 +38,9 @@
   1. Tema prototipado: se ha de implementar un prototipo, con que sea en fidelidad alta es suficiente, y con que tenga interacciones entre las diferentes vistas es suficiente.
   2. Tema maquetación CSS: se puede usar tanto CSS, como SASS, como Tailwind con librerías de componentes como shadcn, total libertad. Ha de ser responsive (media querys) y accesible (rem, contraste frente/fondo, alt,..)
   3. Tema lógica frontend: la aplicación ha de estar implementada en alguna tecnología frontend como React, Angular, Vue..., total libertad.
-  4. Tema lógica backend: tengo que preguntar si es posible usar cualquiera como Node.js de Next o hay que usar sí o sí Laravel..
-  5. Tema base de datos: se ha de usar una base de datos relacional, por ejemplo PostgreSQL (Supabase) con Prisma como ORM
-  6. Tema despliegue: pues no vale Vercel, ha de ser Docker que vosotros tengáis que configurar.
+  4. Tema lógica backend: se ha de usar lo dado en el módulo de backend con la tecnología que decidáis.
+  5. Tema base de datos: se ha de usar una base de datos relacional
+  6. Tema despliegue: se ha de usar lo dado en el módulo de despliegue con la tecnología que decidáis.
 
 ## Anteproyecto:  
 
@@ -59,6 +59,13 @@
 ## Revisión (checkpoint): 
 
 - Cada 15 días o semanales, vosotros me decís,...
+
+## Testing (opcional):
+
+Podéis hacer pruebas durante el ciclo de vida de vuestro proyecto de diferentes pruebas:
+* pruebas unitarias con Jest con React Testing Library => para testar una función, un hook, un componente aislado.
+* pruebas de integración con Jest con React Testing Library => para probar la integración de varios componentes. Por ejemplo: interacción entre un componente y el context api.
+* pruebas E2E (end-to-end) con Cypress => para probar un flujo completo. Por ejemplo: el flujo de meter un producto en un carrito, el flujo de logearse, el flujo de registrase,...
 
 ## Entrega de proyecto: 
 
