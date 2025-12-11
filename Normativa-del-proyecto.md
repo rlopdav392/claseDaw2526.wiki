@@ -1,6 +1,4 @@
-# Normativa del proyecto
-
-## Requisitos:
+# Requisitos:
 
 * **Funcionalidades** - La aplicación desarrollada debe incluir los siguientes elementos:
 
@@ -56,17 +54,11 @@
      - Este apartado irá actualizándose durante todo el ciclo de vida del proyecto, metiendo todas las librerías y tecnologías que se vayan usando (ejemplo: Redux Toolkit, React Query, Toast,...)
   6. Esquema entidad-relación de la base de datos, puede ir también con una explicación textual tanto de las entidades que allí aparecen como de las relaciones de las mismas.
 
-## Revisión (checkpoint): 
+# Revisión (checkpoint): 
 
 - Cada 15 días o semanales, vosotros me decís,...
 
-
-## Testing (opcional):
-
-[Ir al apartado de Embelleciendo vuestro proyecto => Testing](https://github.com/rlopdav392/claseDaw2526/wiki/Embelleciendo-nuestro-proyecto#testing)
-
-
-## Entrega de proyecto: 
+# Entrega de proyecto: 
 
 1. Instalación: prerequisitos,...
 2. Manual de usuario en formato video y en formato texto
@@ -86,7 +78,7 @@
 6. Mejoras / propuestas en una nueva versión a futuro: dejarlo abierto a nuevas funcionalidades.
 7. Bibliografía: enlaces a documentación oficial de las tecnologías usadas
 
-## Exposiciones: 
+# Exposiciones: 
 
 - Tiempo máximo de 10 minutos para la misma.
 
