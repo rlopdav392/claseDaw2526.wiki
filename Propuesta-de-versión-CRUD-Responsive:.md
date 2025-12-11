@@ -1,6 +1,6 @@
 Pues yo cambiaría totalmente la arquitectura o disposición de los datos, no hay que mantener la misma disposición, no tiene porque seguir siendo una table, yo lo pasaría a cards:
 
-****Tabla en desktop  + cards en mobile, con renderizado condicional desde React
+**Tabla en desktop  + cards en mobile, con renderizado condicional desde React**
 
 ```jsx
 function useIsMobile() {
