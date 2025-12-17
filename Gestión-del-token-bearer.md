@@ -1,6 +1,6 @@
 # Creamos el token desde backend
 
-[Ejemplo login desde backend](login backend.jpg)
+[Ejemplo login desde backend](https://github.com/rlopdav392/claseDaw2526/blob/main/login%20backend.jpg)
 
 
 # Petición a backend del token bearer y decodificación con jwtDecode
