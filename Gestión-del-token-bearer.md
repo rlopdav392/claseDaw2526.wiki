@@ -1,4 +1,4 @@
-# Gestión token bearer desde cliente
+# Petición a backend del token bearer y decodificación con jwtDecode
 
 ```jsx 
 "use client"
@@ -50,19 +50,19 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const login = async (email: string, password: string, rememberMe: boolean) => {
     try {
-      const response = await fetch(LOGIN, {
-        method: "POST",
-        headers: {
-          accept: "text/plain",
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({ email, password }),
-      })
+**      const response = await fetch(LOGIN, {**
+        **method: "POST",**
+        **headers: {**
+          **accept: "text/plain",**
+          **"Content-Type": "application/json",**
+        **},**
+        **body: JSON.stringify({ email, password }),**
+      **})**
 
       if (!response.ok) throw new Error("Credenciales inválidas")
 
       const token = await response.text()
-      const decodedUser: DecodedUser = jwtDecode(token)
+**      const decodedUser: DecodedUser = jwtDecode(token)**
 
       setUser(decodedUser)
       setIsAuthenticated(true)
@@ -99,4 +99,14 @@ export function useAuth() {
   return context
 }
 
+```
+
+# Uso del token en cada fetchinga data, pues dentro de la cabecera de la promesa
+
+```jsx
+ const response = await fetch(`${GETCURRENTUSER}${id}`, {
+                headers:{
+                    Authorization: `Bearer ${token}`
+                }
+            })
 ```
