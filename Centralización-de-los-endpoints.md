@@ -1,4 +1,3 @@
-# Tipos de variables de entorno
 # Hay dos tipos de variable de entorno que podemos usar:
 
 ## Variables de entorno que se resuelven en tiempo de compilación
