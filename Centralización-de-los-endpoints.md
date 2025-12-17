@@ -42,7 +42,7 @@ exec "$@"
 ```
 ## Arranque en producción  del docker frontend
 docker run -e VITE_API_BASE_URL=https://splitzy-back -p 5173:80 frontend-app
-Este comando le paso el valor de la variable de entorno ya en producción y ejecuta script docker-entrypoint.sh, que lo que hace es sobreescribir ese valor en el source
+Este comando le paso el valor de la variable de entorno ya en producción y ejecuta script docker-entrypoint.sh, que lo que hace es sobreescribir ese valor y como lo hace, pues modifica public/config.js, que es leído en runtime por src/config.js mediante window._env_.API_BASE_URL.
 
 ## Arranque en desarrollo
 npm run dev => Lee el valor por defecto de la variable de entorno: API_BASE_URL: "http://localhost:7044"
