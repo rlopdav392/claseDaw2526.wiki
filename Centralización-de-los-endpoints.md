@@ -6,12 +6,12 @@
 
 ## Variables de entorno que se resuelven en runtime 
 - Definición:
+```js
 window._env_ = {
   API_BASE_URL: "http://localhost:7044"
 }
-
--Lectura:
-API_BASE_URL = window._env_.API_BASE_URL
+```
+-Lectura: API_BASE_URL = window._env_.API_BASE_URL
 
 
 # Centralización de los endpoint haciendo uso de variables de entorno que se resuelven en runtime
