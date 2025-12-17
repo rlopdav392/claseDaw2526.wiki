@@ -6,24 +6,31 @@
 # Petición a backend del token bearer y decodificación con jwtDecode
 
 ```jsx 
-
-import jwtDecode from "jwt-decode"
-
-
-  const login = async (email: string, password: string, rememberMe: boolean) => {
-    try {
       const response = await fetch(LOGIN, {
         method: "POST",
         headers: {
-          accept: "text/plain",
+          accept: "application/json",
           "Content-Type": "application/json",
         },
         body: JSON.stringify({ email, password }),
       })
 
-      const token = await response.text()
-      const decodedUser: DecodedUser = jwtDecode(token)
+      if (!response.ok) {
+        throw new Error("Credenciales inválidas")
+      }
 
+      const data: { token: string; rol: string; displayName: string } = await response.json()
+
+      const userData = {
+        token: data.token,
+        rol: data.rol,
+        displayName: data.displayName,
+      }
+
+      setUser(userData)
+      setIsAuthenticated(true)
+      const storageData = JSON.stringify(userData)
+      localStorage.setItem("user", storageData)
 
 ```
 
