@@ -1,5 +1,7 @@
 # Creamos el token desde backend
 
+[Ejemplo login desde backend](login backend.jpg)
+
 
 # Petición a backend del token bearer y decodificación con jwtDecode
 
