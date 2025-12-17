@@ -29,6 +29,8 @@ import jwtDecode from "jwt-decode"
 
 # Uso del token en cada fetchinga data, pues dentro de la cabecera de la promesa
 
+[Ejemplo fetching data desde token](https://github.com/rlopdav392/claseDaw2526/blob/main/fetching%20data%20con%20token.jpg)
+
 ```jsx
  const response = await fetch(`${GETCURRENTUSER}${id}`, {
                 headers:{
