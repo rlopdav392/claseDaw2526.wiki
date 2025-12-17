@@ -50,14 +50,14 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const login = async (email: string, password: string, rememberMe: boolean) => {
     try {
-**      const response = await fetch(LOGIN, {**
-        **method: "POST",**
-        **headers: {**
-          **accept: "text/plain",**
-          **"Content-Type": "application/json",**
-        **},**
-        **body: JSON.stringify({ email, password }),**
-      **})**
+      const response = await fetch(LOGIN, {
+        method: "POST",
+        headers: {
+          accept: "text/plain",
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({ email, password }),
+      })
 
       if (!response.ok) throw new Error("Credenciales inválidas")
 
