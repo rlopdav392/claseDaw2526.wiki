@@ -3,7 +3,7 @@
 [Ejemplo login desde backend](https://github.com/rlopdav392/claseDaw2526/blob/main/login%20backend.jpg)
 
 
-# Petición a backend del token bearer y decodificación con jwtDecode
+# Petición a backend del token bearer
 
 ```jsx 
       const response = await fetch(LOGIN, {
