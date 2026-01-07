@@ -15,3 +15,4 @@
 * **Forms/Validaciones**: zod
 * **CSS**: modules CSS, tailwind
 * **Rounting**: React router dom, next: Next.js App Router
+* **Búsquedas/filtrado**: useSearchParam o Nuqs
