@@ -24,8 +24,8 @@ ENDPOINTS = {
 };
 ```
 
-# 3. Docker build- time
-- La URL de producción del backend se inyecta durante la construcción de la imagen Docker
+# 3. Docker build-time
+- La URL de producción del backend se inyecta durante la construcción de la imagen Docker, esto es, en fase build-time.
 
 ```sh
 ARG VITE_API_BASE_URL
