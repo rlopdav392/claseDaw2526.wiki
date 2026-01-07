@@ -13,7 +13,7 @@ export const getBaseUrl = () => {
   return baseUrl;
 };
 ```
-# 2.Endpoint centralizados
+# 2. Endpoint centralizados
 ```js
 ENDPOINTS = {
   LOGIN: `${API_BASE_URL}/api/Auth/login`,
@@ -22,5 +22,5 @@ ENDPOINTS = {
 };
 ```
 
-# 3 Definir variable de entorno en docker en buildtime
+# 3. Definir variable de entorno en docker en buildtime
 
