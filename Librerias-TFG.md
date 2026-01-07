@@ -4,6 +4,14 @@
 * **UI componentes**: ShadCN (typscript), Material UI (typescript), Chakra UI (no typscript)
 * **Autenticación**: Next (Lucia, next auth, Oslo,..) React(contexto con localstorage / sesion storage)
 * **Conditional styling**: CLSX, classnames
-* **Forms/validation**s: React Hook Form, Los loaders de react router dom o sino con useState/useRef, zod, Next: serveraction - use Action
+* **Forms/loader+input**: 
+    - Lectura de los input con useState(controlled Form) o useRef(uncontrolled Form)
+    - O uso de los loader y actions de react router dom para la lectura de los input: los loaders de por si son bloqueantes, para una mejor experiencia de la UI, los loader los podemos hacer no bloqueantes con defer + supense fallback + await
+    - En Next: con los server action y useServerAction
+* **Forms/errores**:
+   - Errores durante el fetching data: Son capturados en ruta con los loader - errorElement/useRouteError
+   - Errores de validación del formulario: Son capturados en componente con los actionData - useActionData
+* **Forms/onChange**: useDebouncedCallback o lodash.
+* **Forms/Validaciones**: zod
 * **CSS**: modules CSS, tailwind
 * **Rounting**: React router dom, next: Next.js App Router
