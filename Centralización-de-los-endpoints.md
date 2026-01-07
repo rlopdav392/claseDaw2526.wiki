@@ -1,4 +1,4 @@
-Las variables de entorno se definirán en build-time y no en run-time, por simplicidad.
+-  Las variables de entorno se definirán en build-time y no en run-time, por simplicidad.
 
 # 1. Función para obtener el dominio (la base de la url)
 - Variable de entorno Vite-React: VITE_API_BASE_URL
@@ -39,7 +39,7 @@ docker build \
 ```
 
 # 4. Docker run-time
-Aqui ya no hace definir la variable de entorno, ya que se hace en build-time
+- Aqui ya no hace definir la variable de entorno, ya que se hace en build-time
 ```sh
 docker run -p 5173:80 frontend-app
 ```
