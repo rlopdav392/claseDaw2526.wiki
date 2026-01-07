@@ -1,4 +1,6 @@
-# Hay dos tipos de variable de entorno que podemos usar:
+# Arquitectura: React + Laravel
+
+Hay dos tipos de variable de entorno que podemos usar:
 
 ## Variables de entorno que se resuelven en tiempo de compilación
 - Definición: Se definen como VITE_* en .env o como --build-arg en Docker. Ejemplo: VITE_API_BASE_URL=https://localhost:7044
@@ -47,3 +49,32 @@ exec "$@"
 
 ## Arranque en desarrollo
 npm run dev => Lee el valor por defecto de la variable de entorno: API_BASE_URL: "http://localhost:7044"
+
+# Arquitectura Next
+```js
+getBaseUrl 
+export const getBaseUrl = () => {
+  const environment = process.env.NODE_ENV;
+
+  const baseUrl =
+    environment === "development"
+      ? "http://localhost:3000"
+      : `https://${process.env.NEXT_PUBLIC_VERCEL_URL}`;
+
+  return baseUrl;
+};
+
+ENDPOINTS = {
+  LOGIN: `${API_BASE_URL}/api/Auth/login`,
+  REGISTER: `${API_BASE_URL}/api/Auth/register`,
+  PRODUCTS: `${API_BASE_URL}/api/products`,
+};
+
+Arranque docker definiendo variable de entorno vercel
+docker run \
+  -e NODE_ENV=production \
+  -e NEXT_PUBLIC_VERCEL_URL=mi-backend-prod.com \
+  -p 3000:3000 \
+  next-app
+
+```
