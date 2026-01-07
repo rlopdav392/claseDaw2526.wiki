@@ -24,7 +24,7 @@ ENDPOINTS = {
 };
 ```
 
-# 3. Docker build- time - durante la generación de la imnagen docker
+# 3. Docker build- time
 - La URL de producción del backend se inyecta durante la construcción de la imagen Docker
 
 ```sh
@@ -40,6 +40,7 @@ docker build \
 
 # 4. Docker run-time
 Aqui ya no hace definir la variable de entorno, ya que se hace en build-time
+```sh
 docker run -p 5173:80 frontend-app
-
+```
 
