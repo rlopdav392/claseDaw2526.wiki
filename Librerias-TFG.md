@@ -7,7 +7,7 @@
 * **Forms/loader+input**: 
     - Lectura de los input con useState(controlled Form) o useRef(uncontrolled Form)
     - O uso de los loader y actions de react router dom para la lectura de los input: los loaders de por si son bloqueantes, para una mejor experiencia de la UI, los loader los podemos hacer no bloqueantes con defer + supense fallback + await
-    - En Next: con los server action y useServerAction
+    - En Next: por defecto es bloqueante como los loader, entonces para conseguir el renderizado incremental o streaming, se usa tbe los suspense-fallback-await y ya.
 * **Forms/errores**:
    - Errores durante el fetching data: Son capturados en ruta con los loader - errorElement/useRouteError
    - Errores de validación del formulario: Son capturados en componente con los actionData - useActionData
