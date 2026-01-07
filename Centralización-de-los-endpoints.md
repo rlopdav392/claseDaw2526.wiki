@@ -1,6 +1,6 @@
 # Arquitectura: React + Laravel
-.env.production: VITE_API_BASE_URL=https://mi-backend-prod.com
-.env.local: VITE_API_BASE_URL=http://localhost:7044
+- .env.production: VITE_API_BASE_URL=https://mi-backend-prod.com
+- .env.local: VITE_API_BASE_URL=http://localhost:7044
 
 ```js
 
