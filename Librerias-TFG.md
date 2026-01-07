@@ -1,5 +1,5 @@
 * **Contexto**: Context API, Redux Toolkit, Zustand
-* **Fetching **data: [ React Query, SWR ] + Axios o Fetching data
+* **Fetching data**: [ React Query, SWR ] + Axios o Fetching data
 * **UI iconos**: Lucide React, heroicons, ...
 * **UI componentes**: ShadCN (typscript), Material UI (typescript), Chakra UI (no typscript)
 * **Autenticación**: Next (Lucia, next auth, Oslo,..) React(contexto con localstorage / sesion storage)
