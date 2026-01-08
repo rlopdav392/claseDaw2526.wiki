@@ -16,3 +16,4 @@
 * **CSS**: modules CSS, tailwind
 * **Routing**: React router dom, next: Next.js App Router
 * **Búsquedas/filtrado**: useSearchParam o Nuqs
+* **Paginación: Nuqs
