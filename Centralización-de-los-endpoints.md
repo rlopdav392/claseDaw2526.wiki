@@ -39,7 +39,7 @@ docker build \
 ```
 
 # 4. Docker run-time
-- Aqui ya no hace definir la variable de entorno, ya que se hace en build-time
+- Aqui ya no hace falta definir la variable de entorno, ya que se hace en build-time
 ```sh
 docker run -p 5173:80 frontend-app
 ```
