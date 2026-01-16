@@ -1,22 +1,38 @@
--  Las variables de entorno se definirán en build-time y no en run-time, por simplicidad.
 
-# 1. Función para obtener el dominio (la base de la url)
-- Variable de entorno Vite-React: VITE_API_BASE_URL
-- Variable de entorno Next: NEXT_PUBLIC_VERCEL_URL
+
+# 1. Función para obtener el dominio (la base de la url) 
+
+## 1.1 En VITE: recomendado definirlo en build-time
+
+```js
+export const getBaseUrl = () => { 
+  const environment = process.env.NODE_ENV; 
+  const baseUrl = 
+        environment === "development" 
+         ? "http://localhost:7044" 
+        :  process.env.VITE_API_BASE_URL; 
+  return baseUrl; 
+};
+```
+
+## 1.2 EN NEXT: se puede definir en runtime
+
 ```js
 export const getBaseUrl = () => {
-  const environment = process.env.NODE_ENV;
+  const environment = import.meta.env.MODE;
 
   const baseUrl =
     environment === "development"
       ? "http://localhost:7044"          
-      : process.env.VITE_API_BASE_URL;  // Producción, definida en build-time 
+      : import.meta.env.NEXT_PUBLIC_VERCEL_URL; 
 
   return baseUrl;
 };
 ```
+
 # 2. Endpoint centralizados
 ```js
+const API_BASE_URL = getBaseUrl();
 ENDPOINTS = {
   LOGIN: `${API_BASE_URL}/api/Auth/login`,
   REGISTER: `${API_BASE_URL}/api/Auth/register`,
@@ -24,7 +40,7 @@ ENDPOINTS = {
 };
 ```
 
-# 3. Docker build-time
+# 3. docker: Definición de la variable de entorno en build-time para VITE
 - La URL de producción del backend se inyecta durante la construcción de la imagen Docker, esto es, en fase build-time.
 
 ```sh
@@ -32,15 +48,13 @@ ARG VITE_API_BASE_URL
 
 
 RUN VITE_API_BASE_URL=$VITE_API_BASE_URL npm run build
-
-docker build \
-  --build-arg VITE_API_BASE_URL=https://mi-backend-prod.com \
-  -t frontend-app .
+En docker compose:
+args:
+        VITE_API_BASE_URL: https://api.miapp.com
 ```
 
-# 4. Docker run-time
-- Aqui ya no hace falta definir la variable de entorno, ya que se hace en build-time
-```sh
-docker run -p 5173:80 frontend-app
-```
+# 4. docker: Definición de la variable de entorno en runtime para NEXT
+  environment:
+      NEXT_PUBLIC_API_BASE_URL: https://api.miapp.com
+
 
