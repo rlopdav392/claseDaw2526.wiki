@@ -13,6 +13,10 @@
    - Errores de validación del formulario: Son capturados en componente con los actionData - useActionData
 * **Forms/onChange**: useDebouncedCallback o lodash.
 * **Forms/Validaciones**: zod
+* **Form/en Next => hook action state, codigo de referencia: 
+      - [formulario](https://github.com/rlopdav392/claseDaw2526/blob/main/NEXT/form%20server%20action/sign-in-form2.tsx)
+      - [action del form](https://github.com/rlopdav392/claseDaw2526/blob/main/NEXT/form%20server%20action/sing-in2.ts)
+      - [tipado del actionstate](https://github.com/rlopdav392/claseDaw2526/blob/main/NEXT/form%20server%20action/types.ts)
 * **CSS**: modules CSS, tailwind
 * **Routing**: React router dom, next: Next.js App Router
 * **Búsquedas/filtrado**: useSearchParam o Nuqs
