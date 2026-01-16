@@ -46,15 +46,15 @@ ENDPOINTS = {
 - La URL de producción del backend se inyecta durante la construcción de la imagen Docker, esto es, en fase build-time.
 
 ```sh
-Dockerfile
+**Dockerfile**
 
 ARG VITE_API_BASE_URL
 ENV VITE_API_BASE_URL=$VITE_API_BASE_URL
 
 RUN npm run build
-
-
-docker-compose.yml
+```
+```sh
+**docker-compose.yml**
 
 build:
   context: .
@@ -63,8 +63,9 @@ build:
 ```
 
 # 4. docker: Definición de la variable de entorno en runtime para NEXT
- yaml
+```sh
+ **yaml**
   environment:
       NEXT_PUBLIC_API_BASE_URL: https://api.miapp.com
-
+```
 
