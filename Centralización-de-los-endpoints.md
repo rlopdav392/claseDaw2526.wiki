@@ -5,13 +5,15 @@
 ## 1.1 En VITE: recomendado definirlo en build-time
 
 ```js
-export const getBaseUrl = () => { 
-  const environment = process.env.NODE_ENV; 
-  const baseUrl = 
-        environment === "development" 
-         ? "http://localhost:7044" 
-        :  process.env.VITE_API_BASE_URL; 
-  return baseUrl; 
+export const getBaseUrl = () => {
+  const environment = import.meta.env.MODE;
+
+  const baseUrl =
+    environment === "development"
+      ? "http://localhost:7044"
+      : import.meta.env.VITE_API_BASE_URL;
+
+  return baseUrl;
 };
 ```
 
@@ -19,12 +21,12 @@ export const getBaseUrl = () => {
 
 ```js
 export const getBaseUrl = () => {
-  const environment = import.meta.env.MODE;
+  const environment = process.env.NODE_ENV;
 
   const baseUrl =
     environment === "development"
-      ? "http://localhost:7044"          
-      : import.meta.env.NEXT_PUBLIC_VERCEL_URL; 
+      ? "http://localhost:7044"
+      : process.env.NEXT_PUBLIC_API_BASE_URL;
 
   return baseUrl;
 };
@@ -44,16 +46,24 @@ ENDPOINTS = {
 - La URL de producción del backend se inyecta durante la construcción de la imagen Docker, esto es, en fase build-time.
 
 ```sh
+Dockerfile
+
 ARG VITE_API_BASE_URL
+ENV VITE_API_BASE_URL=$VITE_API_BASE_URL
+
+RUN npm run build
 
 
-RUN VITE_API_BASE_URL=$VITE_API_BASE_URL npm run build
-En docker compose:
-args:
-        VITE_API_BASE_URL: https://api.miapp.com
+docker-compose.yml
+
+build:
+  context: .
+  args:
+    VITE_API_BASE_URL: https://api.miapp.com
 ```
 
 # 4. docker: Definición de la variable de entorno en runtime para NEXT
+ yaml
   environment:
       NEXT_PUBLIC_API_BASE_URL: https://api.miapp.com
 
