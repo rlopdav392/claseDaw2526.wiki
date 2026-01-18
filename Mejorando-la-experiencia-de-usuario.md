@@ -56,3 +56,9 @@ results.forEach((r, i) => {
 });
 //Ejecución concurrente en paralelo - tiempo total max(t1,t2), la usamos cuando queremos una ejecución en paralelo, pero no importa que las dos se //ejecuten, quiero decir, que si una falla, quiero que se ejecute la otra.
 ```
+
+## Paginación
+Los ORM como prisma, traen ya take y skip (offset). Pero para paginaciones grandes, se recomienda usar cursor-based-pagination
+
+## Upsert
+Muchos ORM traen ya upsert que es hacer en una sola operación el editar y el crear
