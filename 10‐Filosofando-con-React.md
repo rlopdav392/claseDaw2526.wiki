@@ -1,12 +1,10 @@
 1-Gestión de formularios con javascript vanilla (versión imperativa) versus con React (versión declarativa)
  ```jsx     
-import { useState } from "react";
-
-function LoginDeclarativo() {
-  const [username, setUsername] = useState("");
-
+function LoginImperativo() {
   function handleSubmit(e) {
     e.preventDefault();
+
+    const username = e.target.username.value;
     console.log(username);
   }
 
@@ -14,8 +12,7 @@ function LoginDeclarativo() {
     <form onSubmit={handleSubmit}>
       <input
         type="text"
-        value={username}
-        onChange={(e) => setUsername(e.target.value)}
+        name="username"
         placeholder="Usuario"
       />
       <button type="submit">Login</button>
@@ -23,7 +20,7 @@ function LoginDeclarativo() {
   );
 }
 
-export default LoginDeclarativo;
- ```j
+export default LoginImperativo;
+ ```
 
 
