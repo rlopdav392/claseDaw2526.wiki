@@ -2,7 +2,7 @@
 
 # 1. Función para obtener el dominio (la base de la url) 
 
-## 1.1 En VITE: recomendado definirlo en build-time
+## 1.1 En VITE: 
 
 ```js
 export const getBaseUrl = () => {
@@ -17,7 +17,7 @@ export const getBaseUrl = () => {
 };
 ```
 
-## 1.2 EN NEXT: se puede definir en runtime
+## 1.2 EN NEXT: 
 
 ```js
 export const getBaseUrl = () => {
@@ -42,30 +42,8 @@ ENDPOINTS = {
 };
 ```
 
-# 3. docker: Definición de la variable de entorno en build-time para VITE
-- La URL de producción del backend se inyecta durante la construcción de la imagen Docker, esto es, en fase build-time.
+# 3. Dándole valor a las variables de entorno (NEXT_PUBLIC_API_BASE_URL o API_BASE_URL)
 
-```sh
-**Dockerfile**
+- Pues se puede dar valor desde un .env que creeis en vuestro frontend, o sino desde el docker-compose.yml, lo suyo desde el docker, en la capa más externa.
 
-ARG VITE_API_BASE_URL
-ENV VITE_API_BASE_URL=$VITE_API_BASE_URL
-
-RUN npm run build
-```
-```sh
-**docker-compose.yml**
-
-build:
-  context: .
-  args:
-    VITE_API_BASE_URL: https://api.miapp.com
-```
-
-# 4. docker: Definición de la variable de entorno en runtime para NEXT
-```sh
- **yaml**
-  environment:
-      NEXT_PUBLIC_API_BASE_URL: https://api.miapp.com
-```
 
