@@ -1,5 +1,9 @@
 1-Gestión de formularios con javascript vanilla (versión imperativa) versus con React (versión declarativa)
 
+# Ejemplo de Login en React
+
+A continuación se comparan dos enfoques para leer inputs en un formulario.
+
 <div style="display: flex; gap: 2rem;">
 
   <div style="flex: 1;">
@@ -50,4 +54,6 @@ function LoginDeclarativo() {
   </div>
 
 </div>
+
+Este ejemplo muestra claramente la diferencia entre ambos paradigmas.
 
