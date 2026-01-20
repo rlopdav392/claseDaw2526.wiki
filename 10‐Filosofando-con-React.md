@@ -1,14 +1,12 @@
 1-Gestión de formularios con javascript vanilla (versión imperativa) versus con React (versión declarativa)
 
-# Ejemplo de Login en React
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
 
-A continuación se comparan dos enfoques para leer inputs en un formulario.
+<h3>Imperativo (DOM / e.target)</h3>
 
-<div style="display: flex; gap: 2rem;">
-
-  <div style="flex: 1;">
-    <h3>Imperativo (DOM / e.target)</h3>
-    <pre><code class="language-jsx">
+<pre><code class="language-jsx">
 function LoginImperativo() {
   function handleSubmit(e) {
     e.preventDefault();
@@ -23,12 +21,14 @@ function LoginImperativo() {
     </form>
   );
 }
-    </code></pre>
-  </div>
+</code></pre>
 
-  <div style="flex: 1;">
-    <h3>Declarativo (estado React)</h3>
-    <pre><code class="language-jsx">
+    </td>
+    <td width="50%" valign="top">
+
+<h3>Declarativo (estado React)</h3>
+
+<pre><code class="language-jsx">
 import { useState } from "react";
 
 function LoginDeclarativo() {
@@ -50,10 +50,12 @@ function LoginDeclarativo() {
     </form>
   );
 }
-    </code></pre>
-  </div>
+</code></pre>
 
-</div>
+    </td>
+  </tr>
+</table>
 
-Este ejemplo muestra claramente la diferencia entre ambos paradigmas.
+
+
 
