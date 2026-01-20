@@ -1,5 +1,5 @@
 1-Gestión de formularios con javascript vanilla (versión imperativa) versus con React (versión declarativa)
-
+ ```jsx     
 import { useState } from "react";
 
 function LoginDeclarativo() {
@@ -24,6 +24,6 @@ function LoginDeclarativo() {
 }
 
 export default LoginDeclarativo;
-
+ ```j
 
 
