@@ -23,3 +23,5 @@
 
 <img width="527" height="527" alt="imagen" src="https://github.com/user-attachments/assets/5bd42367-30fa-44b8-83e2-8626b3ef23f4" />
 
+# Panel deslizante en NEXT y Tailwind
+[Ejemplo proyecto panel deslizante](https://github.com/rlopdav392/claseDaw2526/tree/main/NEXT/sidebar)
