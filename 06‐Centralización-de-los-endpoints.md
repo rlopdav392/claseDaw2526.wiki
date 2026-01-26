@@ -1,40 +1,20 @@
+# A TENER EN CUENTA:
+- Los ficheros donde definir las variables de entorno son .env.local y .env.production, al parecer .env no se usa.
+- Los nombres de las variables de entorno son:  en VITE: prefijo VITE_, y en NEXT: prefijo NEXT_PUBLIC_
 
+Teniendo en cuenta esto, sería de esta forma, la centralización de endpoints para VITE y para NEXT:
 
-# 1. Función para obtener el dominio (la base de la url) 
-
-## 1.1 En VITE: 
-
-```js
-export const getBaseUrl = () => {
-  const environment = import.meta.env.MODE;
-
-  const baseUrl =
-    environment === "development"
-      ? "http://localhost:7044"
-      : import.meta.env.VITE_API_BASE_URL;
-
-  return baseUrl;
-};
-```
-
-## 1.2 EN NEXT: 
+# VITE: 
 
 ```js
-export const getBaseUrl = () => {
-  const environment = process.env.NODE_ENV;
+.env.local
+VITE_ENDPOINT_URL="http://localhost:3000"
 
-  const baseUrl =
-    environment === "development"
-      ? "http://localhost:7044"
-      : process.env.NEXT_PUBLIC_API_BASE_URL;
+.env.production
+VITE_ENDPOINT_URL="https://api.mitienda.com"
 
-  return baseUrl;
-};
-```
-
-# 2. Endpoint centralizados
 ```js
-const API_BASE_URL = getBaseUrl();
+export const API_BASE_URL = import.meta.env.VITE_ENDPOINT_URL
 ENDPOINTS = {
   LOGIN: `${API_BASE_URL}/api/Auth/login`,
   REGISTER: `${API_BASE_URL}/api/Auth/register`,
@@ -42,8 +22,24 @@ ENDPOINTS = {
 };
 ```
 
-# 3. Dándole valor a las variables de entorno (NEXT_PUBLIC_API_BASE_URL o API_BASE_URL)
+# NEXT: 
 
-- Pues se puede dar valor desde un .env que creeis en vuestro frontend, o sino desde el docker-compose.yml, lo suyo desde el docker, en la capa más externa.
+```js
+.env.local
+NEXT_PUBLIC_ENDPOINT_URL="http://localhost:3000"
+
+.env.production
+NEXT_PUBLIC_ENDPOINT_URL="https://api.mitienda.com"
+
+```js
+export const API_BASE_URL = process.env.NEXT_PUBLIC_ENDPOINT_URL
+ENDPOINTS = {
+  LOGIN: `${API_BASE_URL}/api/Auth/login`,
+  REGISTER: `${API_BASE_URL}/api/Auth/register`,
+  PRODUCTS: `${API_BASE_URL}/api/products`,
+};
+```
+
+
 
 
