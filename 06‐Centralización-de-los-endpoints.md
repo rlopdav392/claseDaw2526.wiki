@@ -1,15 +1,18 @@
 # A TENER EN CUENTA:
-- Los ficheros donde definir las variables de entorno son .env.local y .env.production, al parecer .env no se usa.
-- Los nombres de las variables de entorno son:  en VITE: prefijo VITE_, y en NEXT: prefijo NEXT_PUBLIC_
-- En VITE se acceden a través de import.meta.env.VITE_ENDPOINT_URL
-- En NEXT se acceden a través de process.env.NEXT_PUBLIC_ENDPOINT_URL
+- Ficheros variables de entorno:  .env.development (desarrollo: npm run dev), .env.production (producción: npm run build / start)
+    - Los siguientes ficheros de entorno son comiteados, así que no incluir información sensible:
+       - .env (para cualquier entorno), .env.development (desarrollo: npm run dev), .env.production (producción: npm run build / start)
+    - Los siguientes ficheros de entorno no son commiteados, así que si se puede incluir información sensible:
+       - .env.local
+- Nombre variables de entorno: VITE: prefijo VITE_, y en NEXT: prefijo NEXT_PUBLIC_
+- Lectura variables de entorno: VITE: import.meta.env.VITE_ENDPOINT_URL y NEXT: process.env.NEXT_PUBLIC_ENDPOINT_URL
 
 Teniendo en cuenta esto, sería de esta forma, la centralización de endpoints para VITE y para NEXT:
 
-# VITE: 
+# EJEMPLO CONCRETO EN VITE: 
 
 ```js
-.env.local
+.env.development
 VITE_ENDPOINT_URL="http://localhost:3000"
 
 .env.production
@@ -24,10 +27,10 @@ ENDPOINTS = {
 };
 ```
 
-# NEXT: 
+# EJEMPLO CONCRETO EN NEXT: 
 
 ```js
-.env.local
+.env.development
 NEXT_PUBLIC_ENDPOINT_URL="http://localhost:3000"
 
 .env.production
