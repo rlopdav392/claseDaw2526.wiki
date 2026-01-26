@@ -11,7 +11,7 @@
 - endpoints.ts → APIs externas.
 - paths.ts → rutas internas de tu aplicación (redirects, links, navegación, páginas de Next.js)
 
-# EJEMPLO CONCRETO EN VITE: 
+# EJEMPLO CONCRETO EN VITE FICHERO endpoints.js: 
 
 ```js
 .env.development
@@ -38,7 +38,7 @@ export const ENDPOINTS = {
 
 ```
 
-# EJEMPLO CONCRETO EN NEXT: 
+# EJEMPLO CONCRETO EN NEXT FICHERO endpoints.ts: 
 
 ```js
 .env.development
