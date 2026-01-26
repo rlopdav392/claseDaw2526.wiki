@@ -7,7 +7,9 @@
 - Nombre variables de entorno: VITE: prefijo VITE_, y en NEXT: prefijo NEXT_PUBLIC_
 - Lectura variables de entorno: VITE: import.meta.env.VITE_ENDPOINT_URL y NEXT: process.env.NEXT_PUBLIC_ENDPOINT_URL
 
-
+# ARQUITECTURA PROPUESTA:
+- endpoints.ts → APIs externas.
+- paths.ts → rutas internas de tu aplicación (redirects, links, navegación, páginas de Next.js)
 
 # EJEMPLO CONCRETO EN VITE: 
 
