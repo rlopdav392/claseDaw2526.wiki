@@ -38,6 +38,20 @@ export const ENDPOINTS = {
 
 ```
 
+# EJMPLO CONCRETO EN NEXT FICHERO paths.ts:
+
+```js
+export const homePath = () => "/";
+
+export const pricingPath = () => "/pricing";
+
+export const signUpPath = () => "/sign-up";
+export const signInPath = () => "/sign-in";
+
+export const passwordForgotPath = () => "/password-forgot";
+export const passwordResetPath = () => "/password-reset";
+```
+
 # EJEMPLO CONCRETO EN NEXT FICHERO endpoints.ts: 
 
 ```js
