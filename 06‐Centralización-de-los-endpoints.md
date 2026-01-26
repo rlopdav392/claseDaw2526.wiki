@@ -1,5 +1,5 @@
 # A TENER EN CUENTA:
-- Ficheros variables de entorno:  .env.development (desarrollo: npm run dev), .env.production (producción: npm run build / start)
+- Ficheros variables de entorno: .env.development (desarrollo: npm run dev), .env.production (producción: npm run build / start)
     - Los siguientes ficheros de entorno son comiteados, así que no incluir información sensible:
        - .env (para cualquier entorno), .env.development (desarrollo: npm run dev), .env.production (producción: npm run build / start)
     - Los siguientes ficheros de entorno no son commiteados, así que si se puede incluir información sensible:
@@ -7,7 +7,7 @@
 - Nombre variables de entorno: VITE: prefijo VITE_, y en NEXT: prefijo NEXT_PUBLIC_
 - Lectura variables de entorno: VITE: import.meta.env.VITE_ENDPOINT_URL y NEXT: process.env.NEXT_PUBLIC_ENDPOINT_URL
 
-Teniendo en cuenta esto, sería de esta forma, la centralización de endpoints para VITE y para NEXT:
+
 
 # EJEMPLO CONCRETO EN VITE: 
 
