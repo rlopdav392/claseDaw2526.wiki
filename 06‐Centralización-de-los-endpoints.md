@@ -1,6 +1,8 @@
 # A TENER EN CUENTA:
 - Los ficheros donde definir las variables de entorno son .env.local y .env.production, al parecer .env no se usa.
 - Los nombres de las variables de entorno son:  en VITE: prefijo VITE_, y en NEXT: prefijo NEXT_PUBLIC_
+- En VITE se acceden a través de import.meta.env.VITE_ENDPOINT_URL
+- En NEXT se acceden a través de process.env.NEXT_PUBLIC_ENDPOINT_URL
 
 Teniendo en cuenta esto, sería de esta forma, la centralización de endpoints para VITE y para NEXT:
 
