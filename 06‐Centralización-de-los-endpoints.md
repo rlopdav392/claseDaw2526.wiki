@@ -18,13 +18,22 @@ VITE_ENDPOINT_URL="http://localhost:3000"
 .env.production
 VITE_ENDPOINT_URL="https://api.mitienda.com"
 
-```js
-export const API_BASE_URL = import.meta.env.VITE_ENDPOINT_URL
-ENDPOINTS = {
-  LOGIN: `${API_BASE_URL}/api/Auth/login`,
-  REGISTER: `${API_BASE_URL}/api/Auth/register`,
-  PRODUCTS: `${API_BASE_URL}/api/products`,
+export const API_BASE_URL = import.meta.env.VITE_API_URL;
+
+export const ENDPOINTS = {
+  auth: {
+    login: `${API_BASE_URL}/api/auth/login`,
+    register: `${API_BASE_URL}/api/auth/register`,
+    refresh: `${API_BASE_URL}/api/auth/refresh`,
+    logout: `${API_BASE_URL}/api/auth/logout`,
+  },
+
+  products: {
+    base: `${API_BASE_URL}/api/products`,         // GET all, POST create
+    byId: (id) => `${API_BASE_URL}/api/products/${id}`, // GET one, PUT update, DELETE
+  },
 };
+
 ```
 
 # EJEMPLO CONCRETO EN NEXT: 
@@ -36,12 +45,21 @@ NEXT_PUBLIC_ENDPOINT_URL="http://localhost:3000"
 .env.production
 NEXT_PUBLIC_ENDPOINT_URL="https://api.mitienda.com"
 
-```js
-export const API_BASE_URL = process.env.NEXT_PUBLIC_ENDPOINT_URL
-ENDPOINTS = {
-  LOGIN: `${API_BASE_URL}/api/Auth/login`,
-  REGISTER: `${API_BASE_URL}/api/Auth/register`,
-  PRODUCTS: `${API_BASE_URL}/api/products`,
+
+export const API_BASE_URL = process.env.NEXT_PUBLIC_ENDPOINT_URL;
+
+export const ENDPOINTS = {
+  auth: {
+    login: `${API_BASE_URL}/api/auth/login`,
+    register: `${API_BASE_URL}/api/auth/register`,
+    refresh: `${API_BASE_URL}/api/auth/refresh`,
+    logout: `${API_BASE_URL}/api/auth/logout`,
+  },
+
+  products: {
+    base: `${API_BASE_URL}/api/products`,          // GET all, POST create
+    byId: (id) => `${API_BASE_URL}/api/products/${id}`, // GET one, PUT update, DELETE
+  },
 };
 ```
 
