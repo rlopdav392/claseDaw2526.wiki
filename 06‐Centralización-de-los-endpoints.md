@@ -1,5 +1,5 @@
 #  UN EJEMPLO:
-No es recomendable hacer esto:
+No es recomendable hacer las peticiones escribiendo directamente la URL completa en cada componente:
 
 ```js
  try {
@@ -12,22 +12,42 @@ No es recomendable hacer esto:
         }
 ```
 
-Porque cuando estemos en producción, tendremos que cambiar todas las llamadas a los endpoint, con el dominio de produccion:
+¿Por qué no es recomendable?
+
+Porque esa URL depende del entorno en el que se ejecuta la aplicación.
+
+En desarrollo, por ejemplo, puede ser:
+
+http://localhost:8000/api
+
+Pero en producción podría ser:
+
+https://midominio.com/api
+
+Si esa URL está escrita manualmente en muchos componentes, cuando llegue el momento de desplegar la aplicación habrá que ir cambiando una por una todas las llamadas. Eso hace el código más frágil, más difícil de mantener y más propenso a errores.
+
+La parte variable de la URL, es decir, el dominio base de la API, debe guardarse en una variable de entorno.
+
+Las variables de entorno se utilizan precisamente para almacenar valores que cambian según el entorno.
+
+Ejemplo
+Variable de entorno en desarrollo: VITE_API_URL=http://localhost:8000/api
+Variable de entorno en producción: VITE_API_URL=https://midominio.com/api
+Uso en el código: En lugar de hardcodear la URL completa, construimos el endpoint dinámicamente:
 
 ```js
- try {
-             const response = await fetch("http://dominio_producción/api/users");
-            const data = await response.json();
-            console.log(data);
-            setUsers(data);
-        } catch (error) {
-            console.error("Error al cargar los usuarios:", error);
-        }
+const API_URL = import.meta.env.VITE_API_URL;
+
+try {
+  const response = await fetch(`${API_URL}/users`);
+  const data = await response.json();
+  console.log(data);
+  setUsers(data);
+} catch (error) {
+  console.error("Error al cargar los usuarios:", error);
+}
 ```
-
-Es decir, esa parte de la url del endpoint, contiene un valor que varía según el entorno en el que nos encontramos, es decir, ha de ir en una variable de entorno, que para eso son, para recoger valores que cambian según el entorno donde nos encontramos 
-
-Aquí un ejemplo:
+Aquí un ejemplo donde centralizo la base URL:
 * [fichero variables de entorno desarrollo](https://github.com/rlopdav392/claseDaw2526/blob/main/REACT/Soless-main/Front-End-vFinal/.env.development)
 * [fichero variables de entorno producción](https://github.com/rlopdav392/claseDaw2526/blob/main/REACT/Soless-main/Front-End-vFinal/.env.production)
 * [Montaje de las rutas de forma dinámica, sin harcodear](https://github.com/rlopdav392/claseDaw2526/blob/main/REACT/Soless-main/Front-End-vFinal/src/config.js)
