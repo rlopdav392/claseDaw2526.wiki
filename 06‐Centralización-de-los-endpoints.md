@@ -1,3 +1,39 @@
+#  UN EJEMPLO:
+No es recomendable hacer esto:
+ try {
+            const response = await fetch("http://localhost:8000/api/users");
+            const data = await response.json();
+            console.log(data);
+            setUsers(data);
+        } catch (error) {
+            console.error("Error al cargar los usuarios:", error);
+        }
+Porque cuando estemos en producción, tendremos que cambiar todas las llamadas a los endpoint, con el dominio de produccion:
+
+ try {
+             const response = await fetch("http://dominio_producción/api/users");
+            const data = await response.json();
+            console.log(data);
+            setUsers(data);
+        } catch (error) {
+            console.error("Error al cargar los usuarios:", error);
+        }
+
+Es decir, esa parte de la url del endpoint, contiene un valor que varía según el entorno en el que nos encontramos, es decir, ha de ir en una variable de entorno, que para eso son, para recoger valores que cambian según el entorno donde nos encontramos 
+ try {
+            const response = await fetch(`${GET_USERS_ENDPOINT}`);
+            const data = await response.json();
+            console.log(data);
+            setUsers(data);
+        } catch (error) {
+            console.error("Error al cargar los usuarios:", error);
+        }
+Aquí un ejemplo:
+* [fichero variables de entorno desarrollo](https://github.com/rlopdav392/claseDaw2526/blob/main/REACT/Soless-main/Front-End-vFinal/.env.development)
+* [fichero variables de entorno producción](https://github.com/rlopdav392/claseDaw2526/blob/main/REACT/Soless-main/Front-End-vFinal/.env.production)
+* [Montaje de las rutas de forma dinámica, sin harcodear](https://github.com/rlopdav392/claseDaw2526/blob/main/REACT/Soless-main/Front-End-vFinal/src/config.js)
+* [llamando a un endpoint, que se ha armado su dominio a través de variables de entorno](https://github.com/rlopdav392/claseDaw2526/blob/main/REACT/Soless-main/Front-End-vFinal/src/components/AdminUsersList.jsx)
+
 # A TENER EN CUENTA:
 - Ficheros variables de entorno: .env.development (desarrollo: npm run dev), .env.production (producción: npm run build / start)
     - Los siguientes ficheros de entorno son comiteados, así que no incluir información sensible:
