@@ -1,5 +1,7 @@
 #  UN EJEMPLO:
 No es recomendable hacer esto:
+
+```js
  try {
             const response = await fetch("http://localhost:8000/api/users");
             const data = await response.json();
@@ -8,8 +10,11 @@ No es recomendable hacer esto:
         } catch (error) {
             console.error("Error al cargar los usuarios:", error);
         }
+```
+
 Porque cuando estemos en producción, tendremos que cambiar todas las llamadas a los endpoint, con el dominio de produccion:
 
+```js
  try {
              const response = await fetch("http://dominio_producción/api/users");
             const data = await response.json();
@@ -18,16 +23,10 @@ Porque cuando estemos en producción, tendremos que cambiar todas las llamadas a
         } catch (error) {
             console.error("Error al cargar los usuarios:", error);
         }
+```
 
 Es decir, esa parte de la url del endpoint, contiene un valor que varía según el entorno en el que nos encontramos, es decir, ha de ir en una variable de entorno, que para eso son, para recoger valores que cambian según el entorno donde nos encontramos 
- try {
-            const response = await fetch(`${GET_USERS_ENDPOINT}`);
-            const data = await response.json();
-            console.log(data);
-            setUsers(data);
-        } catch (error) {
-            console.error("Error al cargar los usuarios:", error);
-        }
+
 Aquí un ejemplo:
 * [fichero variables de entorno desarrollo](https://github.com/rlopdav392/claseDaw2526/blob/main/REACT/Soless-main/Front-End-vFinal/.env.development)
 * [fichero variables de entorno producción](https://github.com/rlopdav392/claseDaw2526/blob/main/REACT/Soless-main/Front-End-vFinal/.env.production)
