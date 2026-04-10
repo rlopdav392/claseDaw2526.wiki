@@ -18,5 +18,5 @@ Después, las rutas protegidas consultan ese estado global para decidir si deben
 
 Aquí os paso un ejemplo con la implementación de la opción 2:
 
-[Rutas protegidas](https://github.com/rlopdav392/claseDaw2526/blob/main/REACT/Soless-main/Front-End-vFinal/src/utils/ProtectedRoutes.jsx)
-[Contexto autenticación](https://github.com/rlopdav392/claseDaw2526/blob/main/REACT/Soless-main/Front-End-vFinal/src/context_providers/AuthProvider.jsx)
+* [Rutas protegidas](https://github.com/rlopdav392/claseDaw2526/blob/main/REACT/Soless-main/Front-End-vFinal/src/utils/ProtectedRoutes.jsx)
+* [Contexto autenticación](https://github.com/rlopdav392/claseDaw2526/blob/main/REACT/Soless-main/Front-End-vFinal/src/context_providers/AuthProvider.jsx)
