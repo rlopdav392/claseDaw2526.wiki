@@ -82,5 +82,5 @@ Los componentes no tienen que estar leyendo continuamente localStorage, sino que
 Entonces, la idea, cuando el usuario se logee, guardar la información del mismo en un contexto, pero también en localstorage, porque en ambos sitios? localstorage nos da persistencia frente a refrescos y el estado global nos da, lo que ya hemos dicho, acceso directo al estado del usuario, centralización de código y evitar leer localstorage en cada componente.
 
 Aquí un ejemplo: 
-[login](https://github.com/rlopdav392/claseDaw2526/blob/main/REACT/Soless-main/Front-End-vFinal/src/Pages/Login.jsx)
-[Contexto autenticación](https://github.com/rlopdav392/claseDaw2526/blob/main/REACT/Soless-main/Front-End-vFinal/src/context_providers/AuthProvider.jsx)
+* [login](https://github.com/rlopdav392/claseDaw2526/blob/main/REACT/Soless-main/Front-End-vFinal/src/Pages/Login.jsx)
+* [Contexto autenticación](https://github.com/rlopdav392/claseDaw2526/blob/main/REACT/Soless-main/Front-End-vFinal/src/context_providers/AuthProvider.jsx)
