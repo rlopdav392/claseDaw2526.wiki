@@ -31,9 +31,10 @@ La parte variable de la URL, es decir, el dominio base de la API, debe guardarse
 Las variables de entorno se utilizan precisamente para almacenar valores que cambian según el entorno.
 
 Ejemplo
-Variable de entorno en desarrollo: VITE_API_URL=http://localhost:8000/api
-Variable de entorno en producción: VITE_API_URL=https://midominio.com/api
-Uso en el código: En lugar de hardcodear la URL completa, construimos el endpoint dinámicamente:
+* Variable de entorno en desarrollo: VITE_API_URL=http://localhost:8000/api
+* Variable de entorno en producción: VITE_API_URL=https://midominio.com/api
+
+Entonces en el código en lugar de hardcodear la URL completa, construimos el endpoint dinámicamente:
 
 ```js
 const API_URL = import.meta.env.VITE_API_URL;
