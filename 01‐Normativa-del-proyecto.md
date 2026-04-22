@@ -81,7 +81,7 @@ Al igual que el anteproyecto, se propone realizarlo en github, haciendo uso de d
 
 1. Instalación: prerequisitos,...
 2. Manual de usuario en formato video y en formato texto
-3. Enlace a prototipado Figma en alta fidelidad
+3. Enlace a prototipado Figma en alta fidelidad y enlace a url pública donde está colgada vuestra aplicación
 4. Documentación técnica: 
    1. Coger el apartado de arquitectura del anteproyecto, y documentar el uso de cada una de las librerías/tecnologías usadas en el proyecto (Ejemplo: se ha usado Redux Toolkit para gestionar el contexto de autenticación, de carrito y de la apertura y cierre de las modales, se ha usado React Query para el fetching data, Styled Components para botones reusables,...)
    2. Escalabilidad / reusabilidad: aquí explicar si se ha implementado algún patrón tal que permita escalar / reusar fácilmente el sistema, por ejemplo, tengo un custom hook para el fetching data que permite fácilmente añadir un nuevo componente que haga uso del mismo, tengo un botón reusable con diferentes variantes que permite fácilmente pintar botones en nuevas vistas customizando tanto el aspecto físico: colores, como la lógica, el handler de los botones; he usado variables de entorno en los endpoints, de cara a que si mañana cambia dominio de backend el cambio en el código es en un único fichero; he creado un componente para pintar rápidamente el label + input de los forms, que permita customizar tanto el estilo como la lógica,...
