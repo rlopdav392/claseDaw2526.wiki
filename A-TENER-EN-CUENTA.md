@@ -118,8 +118,6 @@ Ha de estar desplegado en producción haciendo uso de lo dado en clase.
 # EXPOSICIÓN
 
 Se ha de presentar el ciclo de vida del proyecto en orden  
-Se ha de preparar la presentación en el soporte que veas adecuado: Prezi, Canva, etc.
-
 
 #### Contenido de la exposición
 
