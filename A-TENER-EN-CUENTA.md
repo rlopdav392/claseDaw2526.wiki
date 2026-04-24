@@ -1,12 +1,12 @@
-# 🎨 DISEÑO
+# DISEÑO
 
-### Requerimientos
+#### Requerimientos
 - Prototipado de fidelidad alta.  
 - Al menos un **90% de semejanza** entre el prototipo y la maquetación final en CSS.  
 - Diseño CSS **100% responsive**.  
 **Se valorará positivamente el nivel de elaboración y coherencia del diseño trabajado (jerarquía visual, consistencia, componentes)**  
 
-### Buena experiencia de usuario
+#### Buena experiencia de usuario
 Todo el diseño de las vistas ha de girar en **BUENA EXPERIENCIA DE USUARIO**.
 Para ello:
 - Debe existir **total consistencia entre las vistas**.
@@ -45,138 +45,94 @@ Cada uno de los elementos que conforman las vistas ha de estar elegido minuciosa
     - Tipografía
     - Forma (redondeado/cuadrado)
 
-### Enfoque global
+#### Enfoque global
 El diseño debe evolucionar desde:
 - **Átomos simples** (color, tipografía)  
 - **Moléculas** (cards, botones, inputs)  
 - **Sistema completo de vistas**
 
-Todo ello orientado a un único objetivo:
-
-> **UNA BUENA EXPERIENCIA DE USUARIO**
+Todo ello orientado a un único objetivo: **UNA BUENA EXPERIENCIA DE USUARIO**
 
 
-## 💻 DESARROLLO (frontend + backend) 
+# DESARROLLO (frontend + backend) 
 
-### 📌 Requerimientos
+#### Requerimientos
 
-El alumnado deberá desarrollar una aplicación web completa basada en un modelo de negocio elegido, garantizando que dicha aplicación cubra **todo el ciclo de vida funcional** del dominio seleccionado.
+El alumnado deberá desarrollar una aplicación web completa basada en un modelo de negocio elegido, garantizando que dicha aplicación cubra **todo el ciclo de vida funcional** del modelo de negocio seleccionado.
 
-> **Se valorará positivamente la complejidad del modelo implementado.**
+**Se valorará positivamente la complejidad del modelo implementado.**
 
----
-
-### 🧩 Cobertura del modelo de negocio
-
+#### Cobertura del modelo de negocio
 La aplicación deberá ser coherente y consistente con el modelo de negocio planteado, incluyendo todos los procesos necesarios para su correcto funcionamiento.
 
-- Se exige representar el **flujo completo de operaciones** del sistema.
-- No se aceptarán soluciones parciales que omitan fases clave.
+- Se ha de representar el **flujo completo de operaciones** del sistema.
+- Si no se cubre el ciclo de vida completo, el proyecto se considerará incompleto.
 
-> Si no se cubre el ciclo de vida completo, el proyecto se considerará incompleto.
-
----
-
-### 🔐 Sistema de autenticación y roles
-
+#### Sistema de autenticación y roles
 La aplicación deberá implementar un sistema de autenticación con, al menos, los siguientes roles:
 
-- Usuario Administrador  
-- Usuario Registrado  
-- Usuario Anónimo  
+- Usuario Administrador
+- Usuario Registrado
+- Usuario Anónimo
 
-Cada rol deberá disponer de **permisos diferenciados** y acceso a funcionalidades específicas.
+#### Cada rol deberá disponer de permisos diferenciados y acceso a funcionalidades específicas. Vistas y funcionalidades por rol
+- Usuario Administrador
+Gestión completa de usuarios (CRUD: crear, leer, actualizar, eliminar).
+Control general del sistema acorde al modelo de negocio.
 
----
+- Usuario Registrado
+Acceso a vista de perfil.
+Consulta de históricos (pedidos, reservas, acciones, etc.).
+Interacción activa con el sistema (según modelo de negocio).
 
-### 🖥️ Vistas y funcionalidades por rol
+- Usuario Anónimo / Registrado
+Acceso a vistas públicas dinámicas.
 
-#### 👑 Usuario Administrador
-- Gestión completa de usuarios (**CRUD**)
-- Control general del sistema acorde al modelo de negocio
+#### Formularios e interacción con el usuario
+La aplicación deberá incluir formularios que permitan la interacción completa con el sistema, garantizando la entrada y gestión de datos.
+Se exige como mínimo:
+- Formulario de registro de usuario
+- Formulario de inicio de sesión (login)
+- Formulario de edición de perfil
+- Formularios asociados a las operaciones del modelo de negocio: creación y edición de entidades (productos, libros, pedidos, etc.), procesos propios del sistema (reservas, compras, solicitudes, etc.)
 
-#### 👤 Usuario Registrado
-- Acceso a vista de perfil  
-- Consulta de históricos (pedidos, reservas, acciones, etc.)  
-- Interacción activa con el sistema  
+#### Autenticación y gestión de sesiones
+El sistema deberá implementar un mecanismo de autenticación funcional que incluya:
+- Inicio de sesión (login).
+- Cierre de sesión (logout).
+- Persistencia de sesión mediante token, cookies, localStorage o mecanismo equivalente.
+- Control de acceso basado en roles:
+  . Protección de rutas y vistas.
+  . Validación en backend del token para autenticar al usuario, autorización según rol y verificación en cada operación sobre datos (identidad, permisos y rechazo de accesos no autorizados).
 
-#### 🌐 Usuario Anónimo / Registrado
-- Acceso a vistas públicas dinámicas  
+#### Ciclo de vida completo del sistema
+El proyecto deberá reflejar de forma clara el ciclo de vida completo del modelo de negocio, incluyendo todas sus fases principales.
+Ejemplo: Sistema de gestión de biblioteca. Un sistema correcto debería contemplar:
+- Administrador: Alta y gestión de usuarios.
+- Empleado (rol intermedio opcional): Gestión de libros, Gestión de reservas.
+- Cliente (usuario registrado): Registro en el sistema, Reserva de libros, Consulta de histórico.
+- Sistema: Control de fechas de devolución, Gestión de sanciones en caso de retraso.
+- Usuarios (anónimos y registrados): Consulta de catálogo de libros, Navegación paginada, Vista detallada de cada libro.
 
----
-
-### 🧾 Formularios e interacción con el usuario
-
-La aplicación deberá incluir formularios que permitan la interacción completa con el sistema:
-
-- Formulario de registro de usuario  
-- Formulario de inicio de sesión (login)  
-- Formulario de edición de perfil  
-- Formularios del modelo de negocio:
-  - Creación/edición de entidades (productos, libros, pedidos…)  
-  - Procesos propios (reservas, compras, solicitudes…)  
-
----
-
-### 🔐 Autenticación y gestión de sesiones
-
-El sistema deberá incluir:
-
-- Inicio de sesión (login)  
-- Cierre de sesión (logout)  
-- Persistencia de sesión (token, cookies, localStorage o equivalente)  
-
-#### Control de acceso basado en roles:
-- Protección de rutas y vistas  
-- Validación en backend del token para autenticar al usuario  
-- Autorización según rol  
-- Validación en cada operación sobre datos:
-  - Identidad  
-  - Permisos  
-  - Rechazo de accesos no autorizados  
-
----
-
-### 🔄 Ciclo de vida completo del sistema
-
-El proyecto deberá reflejar el ciclo completo del modelo de negocio.
-
-#### Ejemplo: Biblioteca
-
-- **Administrador** → Gestión de usuarios  
-- **Empleado** → Gestión de libros y reservas  
-- **Cliente** → Registro, reserva, histórico  
-- **Sistema** → Control de devoluciones y sanciones  
-- **Usuarios** → Consulta de catálogo, paginación, detalle  
-
----
-
-### 🎯 Criterio de evaluación clave
-
+#### Criterio de evaluación clave
 Se evaluará especialmente:
+- La integridad del flujo del negocio.
+- La conexión entre roles, acciones y datos.
+- La capacidad del sistema para representar un caso real completo.
 
-- Integridad del flujo del negocio  
-- Conexión entre roles, acciones y datos  
-- Capacidad de representar un caso real completo  
-
----
-
-### ❌ Ejemplo de incumplimiento
-
-Si el sistema permite registrar usuarios y mostrar libros, pero no contempla reservas, devoluciones o sanciones, **no se considerará válido**.
+#### Ejemplo de incumplimiento:
+- Si el sistema permite registrar usuarios y mostrar libros, pero no contempla reservas, devoluciones o sanciones, no se considerará válido.
 
 
 
-## 🚀 DESPLIEGUE 
-
-### Despliegue en producción
+# DESPLIEGUE 
 Ha de estar desplegado en producción haciendo uso de lo dado en clase.
 
 ---
 
-## 📄 DOCUMENTACIÓN 
+# DOCUMENTACIÓN 
 
-### Anteproyecto
+#### Anteproyecto
 - Autor  
 - Título  
 - Temática  
@@ -184,7 +140,7 @@ Ha de estar desplegado en producción haciendo uso de lo dado en clase.
 - Arquitectura  
 - Esquema E/R  
 
-### Documentación final
+#### Documentación final
 - Instalación  
 - Vídeo-manual  
 - Enlace a prototipado de alta fidelidad  
@@ -194,45 +150,21 @@ Ha de estar desplegado en producción haciendo uso de lo dado en clase.
 - Mejoras  
 - Bibliografía  
 
----
 
-## 🎤 EXPOSICIÓN
+# EXPOSICIÓN
 
 Se ha de presentar el ciclo de vida del proyecto en orden  
-(se ha de preparar la presentación en el soporte que veas adecuado: Prezi, Canva, etc.)
+Se ha de preparar la presentación en el soporte que veas adecuado: Prezi, Canva, etc.
 
-🔗 **CUADRANTE HORARIO DE LAS EXPOSICIONES**
 
-### Contenido de la exposición
+#### Contenido de la exposición
 
-- **Contextualización del mismo**: de dónde surge la idea, responde a alguna necesidad  
-- **Título, temática, objetivos/conclusión**  
-- **Arquitectura del mismo**: qué tecnologías se han usado para desarrollarlo  
-
-- **Prototipado/Diseño**:
-  - Enseñar vistas principales  
-  - Explicar colores elegidos (primario, secundario, acento, grises…)  
-  - Posible referencia a psicología del color  
-  - Tipografía (fuente y jerarquía)  
-  - Justificación del diseño (accesibilidad, usabilidad, estética)
-
-- **Aplicación**:
-  - Enseñar en producción (no localhost)  
-  - Mostrar flujo de usuario según modelo de negocio  
-    - Ejemplo: reserva de libro en una biblioteca  
-  - Responsive (al menos la vista principal)
-
-- **Dificultades encontradas**:
-  - Explicar cómo se han resuelto  
-
-- **Buenas prácticas de programación / librerías**:
-  - Código reutilizable y escalable  
-  - Ejemplo: custom hooks para fetching  
-  - Gestión de errores reutilizable  
-  - Validaciones centralizadas  
-  - Uso de variables de entorno  
-
-- **Versiones futuras**:
-  - Qué funcionalidades propones a futuro  
-
-- **Preguntas**
+- Contextualización del mismo: de donde surge la idea, responde a alguna necesidad,..
+- Título, temática, descripción
+- Arquitectura del mismo: que tecnologías se han usado para desarrollarlo.
+- Prototipado/Diseño. enseñar las vistas principales, explicando los colores elegidos, el primario y su paleta , el secundario y su paleta si es que hay secundario, el color acento, los grises y su paleta, se puede hablar también de la psicología del color,  la fuente tipográfica (si se ha usado, una o varias (pairing entre fuentes tipográficas), y si es sin serifa o con serifa y porque), la disposición de los elementos en la home y defendiendo que existe una total consistencia, accesibildad y usabilidad en el diseño de todas vuestras vistas lo que repercute en una buena experiencia de usuario.
+- Aplicación en producción: enseñar en producción y no en localhost, al menos el flujo de usuario correspondiente al grueso de vuestro modelo de negocio, por ejemplo, una biblioteca, habría que enseñar todo el flujo correspondiente a la reserva de un libro desde el rol cliente, luego la gestión desde el rol empleado y luego la gestión de usuarios desde el rol admin. Mostrar el responsive por lo menos de la vista principal.
+- Difultades encontradas: Hablar de como se ha llevado a cabo el proceso de la aplicación, esto es, de dificultades que habéis encontrado y como las habéis solventado.
+- Buenas prácticas de programación / librerías a reseñar: Citar alguna parte de vuestro código que os parece de relevancia, por ejemplo, porque haceis uso de alguna librería de gran complejidad, o porque habéis desarrollado un código bastante reusable y escalable, por ejemplo, para el fetching data en vez de llamarlo desde cada página que lo usa, habéis creado un custom hook para el fetching data, por ejemplo, para la gestión de errores, habéis creado un componente reusable que permite pintar siempre debajo de cada input del formulario los errores de validación, por ejemplo los endpoints, los habéis centralizado, de tal forma, que si el día de mañana cambie el dominio solo hay que tocar las variables de entorno.
+- Versiones futuras: qué funcionalidades proponéis en una versión futura.
+- Preguntas
