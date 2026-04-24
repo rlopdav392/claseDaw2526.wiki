@@ -58,10 +58,10 @@ Se exige como mínimo:
 El sistema deberá implementar un mecanismo de autenticación funcional que incluya:
 - Inicio de sesión (login).
 - Cierre de sesión (logout).
-- Persistencia de sesión mediante token, cookies, localStorage o mecanismo equivalente.
+- Persistencia de sesión/token mediante cookies, localStorage o mecanismo equivalente.
 - Control de acceso basado en roles:
-  . Protección de rutas y vistas.
-  . Validación en backend del token para autenticar al usuario, autorización según rol y verificación en cada operación sobre datos (identidad, permisos y rechazo de accesos no autorizados).
+  *  Protección de rutas y vistas.
+  * Validación en backend del token para autenticar al usuario, autorización según rol y verificación en cada operación sobre datos (identidad, permisos y rechazo de accesos no autorizados).
 
 #### Ciclo de vida completo del sistema
 El proyecto deberá reflejar de forma clara el ciclo de vida completo del modelo de negocio, incluyendo todas sus fases principales.
@@ -81,12 +81,8 @@ Se evaluará especialmente:
 #### Ejemplo de incumplimiento:
 - Si el sistema permite registrar usuarios y mostrar libros, pero no contempla reservas, devoluciones o sanciones, no se considerará válido.
 
-
-
 # DESPLIEGUE 
 Ha de estar desplegado en producción haciendo uso de lo dado en clase.
-
----
 
 # DOCUMENTACIÓN 
 
@@ -107,7 +103,6 @@ Ha de estar desplegado en producción haciendo uso de lo dado en clase.
 - Bitácora  
 - Mejoras  
 - Bibliografía  
-
 
 # EXPOSICIÓN
 
