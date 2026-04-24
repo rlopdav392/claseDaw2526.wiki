@@ -8,8 +8,10 @@
 **Se valorará positivamente el nivel de elaboración y coherencia del diseño trabajado (jerarquía visual, consistencia, componentes)**  
 
 Todo el diseño de las vistas deberá estar orientado a ofrecer una BUENA EXPERIENCIA DE USUARIO. Para ello:
-- Ha de existir total consistencia entre las vistas, han de ser accesibles y usables, para ello, 
-- cada uno de los átomos que conforman las vistas han de estar elegidos minuciosamente, y con átomos me refiero a:
+- Ha de existir total consistencia en el diseño de las vistas.
+- Han de ser accesibles y usables, para ello, 
+- Cada uno de los átomos que conforman las vistas han de estar elegidos minuciosamente, y con átomos me refiero a:
+
 * los colores elegidos, el primario y su paleta , el secundario y su paleta si es que hay secundario, el color acento, los grises y su paleta, se puede hablar también de la psicología del color,  si hay varias colores, del método usado para su elección (rueda de colores: complementario, análogo, ..)
 * la fuente tipográfica, si se ha usado, una o varias (pairing entre fuentes tipográficas),y si es sin serifa o con serifa,
 * Los elementos usados para la representación de la información: tablas/listas, cards, rejillas, container o secciones, gráficos, menus laterales/superiores y/o hamburguesa y/o breadcrumb para la navegación, elementos de interacción/acción como puede ser botones, dropdown, checkbox, input
