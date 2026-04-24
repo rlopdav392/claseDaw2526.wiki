@@ -41,18 +41,10 @@ La aplicación deberá implementar un sistema de autenticación con, al menos, l
 - Usuario Registrado
 - Usuario Anónimo
 
-#### Cada rol deberá disponer de permisos diferenciados y acceso a funcionalidades específicas. Vistas y funcionalidades por rol
-- Usuario Administrador
-Gestión completa de usuarios (CRUD: crear, leer, actualizar, eliminar).
-Control general del sistema acorde al modelo de negocio.
-
-- Usuario Registrado
-Acceso a vista de perfil.
-Consulta de históricos (pedidos, reservas, acciones, etc.).
-Interacción activa con el sistema (según modelo de negocio).
-
-- Usuario Anónimo / Registrado
-Acceso a vistas públicas dinámicas.
+Cada rol deberá disponer de permisos diferenciados y acceso a funcionalidades específicas. Vistas y funcionalidades por rol
+- Usuario Administrador: CRUD de usuarios, Control general del sistema acorde al modelo de negocio.
+- Usuario Registrado: acceso a vista perfil tanto en consulta como en edición, interacción activa con el sistema (según modelo de negocio).
+- Usuario Anónimo / Registrado: Acceso a vistas públicas dinámicas / estáticas.
 
 #### Formularios e interacción con el usuario
 La aplicación deberá incluir formularios que permitan la interacción completa con el sistema, garantizando la entrada y gestión de datos.
