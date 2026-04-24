@@ -1,28 +1,21 @@
-## 🎨 DISEÑO
+# 🎨 DISEÑO
 
-### 📌 Requerimientos
-
+### Requerimientos
 - Prototipado de fidelidad alta.  
 - Al menos un **90% de semejanza** entre el prototipo y la maquetación final en CSS.  
 - Diseño CSS **100% responsive**.  
 **Se valorará positivamente el nivel de elaboración y coherencia del diseño trabajado (jerarquía visual, consistencia, componentes)**  
 
----
-
-### 🧠 Buena experiencia de usuario
-
+### Buena experiencia de usuario
 Todo el diseño de las vistas ha de girar en **BUENA EXPERIENCIA DE USUARIO**.
-
 Para ello:
-
 - Debe existir **total consistencia entre las vistas**.
 - Las vistas han de ser **accesibles y usables**.
 
-#### 🔬 Definición de los elementos (átomos)
-
+#### Definición de los elementos (átomos)
 Cada uno de los elementos que conforman las vistas ha de estar elegido minuciosamente:
 
-- **🎨 Colores**
+- **Colores**
   - Color primario y su paleta
   - Color secundario (si existe) y su paleta
   - Color acento
@@ -30,11 +23,11 @@ Cada uno de los elementos que conforman las vistas ha de estar elegido minuciosa
   - Posible uso de psicología del color
   - Método de elección (rueda de colores: complementario, análogo, etc.)
 
-- **🔤 Tipografía**
+- **Tipografía**
   - Uso de una o varias fuentes (pairing tipográfico)
   - Tipos: serif / sans-serif
 
-- **🧱 Elementos de interfaz**
+- **Elementos de interfaz**
   - Representación de información:
     - Tablas, listas, cards, rejillas, contenedores
     - Gráficos
@@ -43,7 +36,7 @@ Cada uno de los elementos que conforman las vistas ha de estar elegido minuciosa
   - Interacción:
     - Botones, dropdowns, checkbox, inputs
 
-- **📐 Disposición de elementos**
+- **Disposición de elementos**
   - Jerarquía visual:
     - Tamaño
     - Espaciado
@@ -52,15 +45,11 @@ Cada uno de los elementos que conforman las vistas ha de estar elegido minuciosa
     - Tipografía
     - Forma (redondeado/cuadrado)
 
----
-
-### 🧩 Enfoque global
-
+### Enfoque global
 El diseño debe evolucionar desde:
-
 - **Átomos simples** (color, tipografía)  
-➡️ **Moléculas** (cards, botones, inputs)  
-➡️ **Sistema completo de vistas**
+- **Moléculas** (cards, botones, inputs)  
+- **Sistema completo de vistas**
 
 Todo ello orientado a un único objetivo:
 
