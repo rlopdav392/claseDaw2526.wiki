@@ -8,14 +8,14 @@
 **Se valorará positivamente el nivel de elaboración y coherencia del diseño trabajado (jerarquía visual, consistencia, componentes)**  
 
 Todo el diseño de las vista ha de girar en BUENA EXPERIENCIA DE USUARIO, para ello, 
-Ha de existir total consistencia entre las vistas, han de ser accesibles y usables, para ello, 
-cada uno de los átomos que conforman las vistas han de estar elegidos minuciosamente, y con átomos me refiero a:
-=>  los colores elegidos, el primario y su paleta , el secundario y su paleta si es que hay secundario, el color acento, los grises y su paleta, se puede hablar también de la psicología del color,  si hay varias colores, del método usado para su elección (rueda de colores: complementario, análogo, ..)
-=> la fuente tipográfica, si se ha usado, una o varias (pairing entre fuentes tipográficas),y si es sin serifa o con serifa,
-=> Los elementos usados para la representación de la información: tablas/listas, cards, rejillas, container o secciones, gráficos, menus laterales/superiores y/o hamburguesa y/o breadcrumb para la navegación, elementos de interacción/acción como puede ser botones, dropdown, checkbox, input
-=> la disposición de esos elementos en la vistas atendiendo a la jerarquía visual (tamaño, espaciado, color, sombra, tipografía, forma (redondeado/cuadrado).   
+- Ha de existir total consistencia entre las vistas, han de ser accesibles y usables, para ello, 
+- cada uno de los átomos que conforman las vistas han de estar elegidos minuciosamente, y con átomos me refiero a:
+* los colores elegidos, el primario y su paleta , el secundario y su paleta si es que hay secundario, el color acento, los grises y su paleta, se puede hablar también de la psicología del color,  si hay varias colores, del método usado para su elección (rueda de colores: complementario, análogo, ..)
+* la fuente tipográfica, si se ha usado, una o varias (pairing entre fuentes tipográficas),y si es sin serifa o con serifa,
+* Los elementos usados para la representación de la información: tablas/listas, cards, rejillas, container o secciones, gráficos, menus laterales/superiores y/o hamburguesa y/o breadcrumb para la navegación, elementos de interacción/acción como puede ser botones, dropdown, checkbox, input
+* la disposición de esos elementos en la vistas atendiendo a la jerarquía visual (tamaño, espaciado, color, sombra, tipografía, forma (redondeado/cuadrado).   
 
-Es decir como se ha ido desde lo más sutil como es la definición de los átomos más simples como es el color, la tipografía, luego más complejos como las moléculas de representación de información (cards, buttons,..) hasta el diseño de todo el ecosistema, donde se refleja ya toda la disposición de esas moleculas en las vistas atendiendo a un único fin, que es UNA BUENA EXPERIENCIA DE USUARIO
+Es decir como se ha ido desde lo más sutil como es la definición de los átomos más simples como es el color, la tipografía, a luego más complejos como las moléculas de representación de información (cards, buttons,..) hasta el diseño de todo el ecosistema, donde se refleja ya toda la disposición de esas moléculas en las vistas atendiendo a un único fin, que es **UNA BUENA EXPERIENCIA DE USUARIO**
 
 
 # DESARROLLO (frontend + backend) 
