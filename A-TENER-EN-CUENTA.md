@@ -58,7 +58,7 @@ Todo ello orientado a un único objetivo: **UNA BUENA EXPERIENCIA DE USUARIO**
 
 #### Requerimientos
 
-El alumnado deberá desarrollar una aplicación web completa basada en un modelo de negocio elegido, garantizando que dicha aplicación cubra **todo el ciclo de vida funcional** del modelo de negocio seleccionado.
+El alumnado deberá desarrollar una aplicación web completa basada en un modelo de negocio elegido, garantizando que dicha aplicación cubra **todo el ciclo de vida funcional** del modelo de negocio seleccionado.Para ello, ha de hacer uso de vistas estáticas, dinámicas, cruds, roles/autenticación.
 
 **Se valorará positivamente la complejidad del modelo implementado.**
 
