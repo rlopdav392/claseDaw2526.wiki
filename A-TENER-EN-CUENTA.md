@@ -32,7 +32,7 @@ El alumnado deberá desarrollar una aplicación web completa basada en un modelo
 La aplicación deberá ser coherente y consistente con el modelo de negocio planteado, incluyendo todos los procesos necesarios para su correcto funcionamiento.
 
 - Se ha de representar el **flujo completo de operaciones** del sistema.
-- Si no se cubre el ciclo de vida completo, el proyecto se considerará incompleto.
+
 
 #### Sistema de autenticación y roles
 La aplicación deberá implementar un sistema de autenticación con, al menos, los siguientes roles:
