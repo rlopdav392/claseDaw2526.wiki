@@ -5,10 +5,7 @@
 - Prototipado de fidelidad alta.  
 - Al menos un **90% de semejanza** entre el prototipo y la maquetación final en CSS.  
 - Diseño CSS **100% responsive**.  
-- Dentro de los requerimientos se detalla a continuación la **buena experiencia de usuario**.  
-
-> **Se valorará positivamente el nivel de elaboración y coherencia del diseño trabajado**  
-> *(jerarquía visual, consistencia, componentes)*
+**Se valorará positivamente el nivel de elaboración y coherencia del diseño trabajado (jerarquía visual, consistencia, componentes)**  
 
 ---
 
