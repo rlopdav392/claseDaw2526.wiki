@@ -39,7 +39,7 @@ La aplicación deberá implementar un sistema de autenticación con, al menos, l
 
 - Usuario Administrador
 - Usuario Registrado
-- Usuario Anónimo
+- Usuario Anónimo (según el modelo de negocio, puede ser que no tenga sentido un usuario anónimo)
 
 Cada rol deberá disponer de permisos diferenciados y acceso a funcionalidades específicas. Vistas y funcionalidades por rol
 - Usuario Administrador: CRUD de usuarios, Control general del sistema acorde al modelo de negocio.
