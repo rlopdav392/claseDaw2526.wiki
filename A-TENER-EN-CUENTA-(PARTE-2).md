@@ -41,7 +41,9 @@ Acordaos de la seguridad a implementar en el fetching data, quiero decir, hay do
 **4. RUTAS PROTEGIDAS:**
 
 Muy importante, la validación de las rutas protegidas, cada vez que se vaya a acceder a una ruta protegida, hay que validar ese token en backend
+
 [ejemplo](https://github.com/jponper533/TFG/blob/main/frontend/src/components/rutaProtegida.jsx)
+
 La protección real siempre debe estar en backend. El componente rutaProtegida del frontend solo controla la navegación/interfaz.
 
 **5. FECHA DE ENTREGA - REQUERIMIENTO MÍNIMOS - SUBIDA DE NOTA**
