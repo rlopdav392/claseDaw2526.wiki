@@ -82,3 +82,5 @@ Pues una vez que ya tenéis los requerimientos mínimos, pues podéis ir a por l
 
 * Contraste de colores: buen contrate entre fondo y frente
 
+* Borrado con confirmación previa
+
