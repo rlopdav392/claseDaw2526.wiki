@@ -1,4 +1,5 @@
 **1. DESPLIEGUE:**
+
 si  desplegáis frontend en  Vercel , teniendo backend en  AWS , para  solucionar el conflicto entre frontend en https y backend en http, una solución es usar vercel como proxy mediante rewrites, para ello, os paso el json que tendríais que poner en la  raíz de vuestro proyecto frontend:
 
 vercel.json:
@@ -13,17 +14,20 @@ vercel.json:
 }
 
 Y habría que definir la siguiente variable de entorno en vercel:
+
 VITE_API_BASE_URL=/api
 
 **2. COMUNICACIÓN ENTRE BACKEND Y FRONTEND**
+
 Importante, podéis usar el lenguaje que queráis para implementarlos, pero lo que sí es necesario, que estén desplegados en diferentes servicios, de tal forma que backend proporcione endpoints para ser consumidos por vuestro frontend.
+
 Sigo..., entonces a la hora de que el frontend consuma esos endpoints, es necesario que hagáis uso de variables de entorno, mirad, os paso el ejemplo del TFG de Javier:
-Define las variables de entorno:
-https://github.com/jponper533/TFG/blob/main/frontend/.env.development
-Define todos los endpoints de backend en un único fichero, haciendo uso de esas variables de entorno:
-https://github.com/jponper533/TFG/blob/main/frontend/endpoints.js
-y luego pues lo consumo en las páginas dinámicas que hacen fetching data:
-https://github.com/jponper533/TFG/blob/main/frontend/src/pages/home.jsx
+
+* [Define las variables de entorno](https://github.com/jponper533/TFG/blob/main/frontend/.env.development)
+* Define todos los endpoints de backend en un único fichero, haciendo uso de esas variables de entorno:
+* https://github.com/jponper533/TFG/blob/main/frontend/endpoints.js
+* y luego pues lo consumo en las páginas dinámicas que hacen fetching data:
+* https://github.com/jponper533/TFG/blob/main/frontend/src/pages/home.jsx
 
 
 **3. FETCHING DATA:**
