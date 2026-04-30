@@ -63,6 +63,7 @@ Pues una vez que ya tenéis los requerimientos mínimos, pues podéis ir a por l
     parte desarrollo: inicio de sesión con Google, chats/foros con WebSockets o suscripciones de Supabase, uso de IA, recuperación de contraseña por email, suscripción con Stripe,...
 
 **6. UX BIEN HECHA** (feedback claro, imágenes accesibles, contraste de colores adecuado)
+
 => UX de fetching data bien hecha, es importante, gestionar bien los tres estados (data, loading, error). de tal forma, que si la conexión va lenta, debería aparecer un "cargando", que si se cae el backend debería aparecer algo como "servicio caído temporalmente".
 
 =>  UX de formularios bien hecha,  se debe hacer tanto validación desde frontend como desde backend, el feedback al usuario ha de ser legible, quiero decir, si hay un error en el formulario porque el usuario no ha escrito bien el email, debe aparecer algo como "formato email incorrecto", para que el usuario sepa exactamente qué campo es el incorrecto y qué error es el que hay en ese campo, y por supuesto que no aparezca en inglés el mensaje.
