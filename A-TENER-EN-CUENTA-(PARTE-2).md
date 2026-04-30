@@ -1,4 +1,4 @@
-**1. DESPLIEGUE: **
+**1. DESPLIEGUE:**
 si  desplegáis frontend en  Vercel , teniendo backend en  AWS , para  solucionar el conflicto entre frontend en https y backend en http, una solución es usar vercel como proxy mediante rewrites, para ello, os paso el json que tendríais que poner en la  raíz de vuestro proyecto frontend:
 
 vercel.json:
