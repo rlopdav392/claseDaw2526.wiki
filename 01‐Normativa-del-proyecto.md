@@ -80,7 +80,7 @@ Cada 15 días o semanales, vosotros me decís,...
 Al igual que el anteproyecto, se propone realizarlo en github, haciendo uso de distintas páginas wikipedia, con la idea de dejarlo todo centralizado, tanto código como documentación en un mismo repositorio.
 
 1. Instalación: prerequisitos,...
-2. Manual de usuario en formato video y en formato texto
+2. Manual de usuario en formato video
 3. Enlace a prototipado Figma en alta fidelidad y enlace a url pública donde está colgada vuestra aplicación
 4. Documentación técnica: 
    1. Coger el apartado de arquitectura del anteproyecto, y documentar el uso de cada una de las librerías/tecnologías usadas en el proyecto (Ejemplo: se ha usado Redux Toolkit para gestionar el contexto de autenticación, de carrito y de la apertura y cierre de las modales, se ha usado React Query para el fetching data, Styled Components para botones reusables,...)
