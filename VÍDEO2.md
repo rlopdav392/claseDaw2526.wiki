@@ -1,6 +1,6 @@
 La idea es que con el vídeo se pueda corregir la mayoría de rúbricas, entonces os pedimos que aparezca lo siguiente:
 
-*** => Las vistas figma**
+**Las vistas figma**
 
 *** => Ciclo de vida de cada usuario**
 
