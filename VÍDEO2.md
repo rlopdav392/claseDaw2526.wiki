@@ -1,12 +1,14 @@
 La idea es que con el vídeo se pueda corregir la mayoría de rúbricas, entonces os pedimos que aparezca lo siguiente:
 
-**Las vistas figma**
+**Las vistas figma para valorar consistencia entre prototipado y aplicación en producción y diseño de la misma**
 
-**Ciclo de vida de cada usuario**
+**Enseñar la aplicación en producción, mostrando el ciclo de vida de cada usuario**
 
-**Que es responsive**
+Y UNA VEZ YA HABÉIS MOSTRADO FIGMA Y VUESTRA APLICAICÓN EN PRODUCCIÓN, YA PASÁIS A PROFUNDIZAR, DENTRO DE VUESTRA APLICACIÓN EN PRODUCCIÓN EN LOS SIGUIENTES ASPECTOS:
 
-**Acceso a datos**: mostrar las vistas que hacéis fetching data que contengan filtros de búsqueda, paginación, mostrar el mensaje de "cargando" si el acceso a backend va lento, mostrar un mensaje claro si el backend está caído.
+**Mostrar que vuestro aplicativo en producción es responsive**
+
+**Acceso a datos**: mostrar las vistas que hacéis fetching data que contengan filtros de búsqueda, paginación, mostrar el mensaje de "cargando" si el acceso a backend va lento...
 
 **Integración backend / frontend**: esto es lo único que voy a pedir de código, pues mostrar como los integráis, por ejemplo si hacéis uso de endpoints centralizados con variables de entornos, o axios con base,..
 
