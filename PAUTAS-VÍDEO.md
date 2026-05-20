@@ -2,7 +2,7 @@ La idea es que con el vídeo se pueda corregir la mayoría de rúbricas, entonce
 
 ## PRIMERO PRESENTÁIS VUESTRO PROTOTIPO FIGMA Y VUESTRA APLICACIÓN EN PRODUCCIÓN DE LA SIGUIENTE MANERA:
 
-* **Prototipado figma**: mostráis las vistas figma para valorar consistencia entre prototipado y aplicación en producción y diseño de la misma
+* **Prototipado figma**: mostráis las vistas figma para valorar consistencia entre prototipado y aplicación en producción y mientras las vais mostrando explicáis las paletas de colores elegidos y la tipografía
 
 * **Aplicativo en producción**: Enseñar la aplicación en producción, mostrando el ciclo de vida de cada usuario
 
