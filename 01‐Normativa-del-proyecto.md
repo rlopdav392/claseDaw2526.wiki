@@ -83,7 +83,7 @@ Al igual que el anteproyecto, se propone realizarlo en github, haciendo uso de d
 
 2. Enlace a prototipado Figma en alta fidelidad y enlace a url pública donde está colgada vuestra aplicación
 
-3. Documentación técnica - código **(frontend + backend): **
+3. Documentación técnica - código **(frontend + backend):**
 
    3.1. Coger el apartado de arquitectura del anteproyecto, y documentar el uso de cada una de las librerías/tecnologías usadas en el proyecto (Ejemplo: se ha usado Redux Toolkit para gestionar el contexto de autenticación, de carrito y de la apertura y cierre de las modales, se ha usado React Query para el fetching data, Styled Components para botones reusables,...) **AQUI PODÉIS DIVIDIRLO EN DOS SUBAPARTADOS, TECNOLOGÍAS BACKEND, TECNOLOGÍAS FRONTEND.**
 
