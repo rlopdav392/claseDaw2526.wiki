@@ -80,7 +80,9 @@ Cada 15 días o semanales, vosotros me decís,...
 Al igual que el anteproyecto, se propone realizarlo en github, haciendo uso de distintas páginas wikipedia, con la idea de dejarlo todo centralizado, tanto código como documentación en un mismo repositorio.
 
 1. Manual de usuario en formato video
+
 2 Enlace a prototipado Figma en alta fidelidad y enlace a url pública donde está colgada vuestra aplicación
+
 3. Documentación técnica - código (frontend + backend): 
 
    3.1. Coger el apartado de arquitectura del anteproyecto, y documentar el uso de cada una de las librerías/tecnologías usadas en el proyecto (Ejemplo: se ha usado Redux Toolkit para gestionar el contexto de autenticación, de carrito y de la apertura y cierre de las modales, se ha usado React Query para el fetching data, Styled Components para botones reusables,...) AQUI PODÉIS DIVIDIRLO EN DOS SUBAPARTADOS, TECNOLOGÍAS BACKEND, TECNOLOGÍAS FRONTEND.
@@ -99,5 +101,7 @@ Al igual que el anteproyecto, se propone realizarlo en github, haciendo uso de d
       * ...
 
 4. Bitácora del proyecto: aquí se ha de documentar el proceso, no el resultado, todas las incidencias que se han ido encontrando, cómo se han solucionado, o si no se han solucionado, cómo se ha quedado la cosa; así como también hay que documentar cómo se ha llevado a cabo la planificación y seguimiento del proyecto, si se ha hecho uso de algún aplicativo para la gestión de proyectos como Jira con su metodología ágil, y si se han ido cumpliendo los plazos preplanificados.
+
 5. Mejoras / propuestas en una nueva versión a futuro: dejarlo abierto a nuevas funcionalidades.
+
 6. Bibliografía: enlaces a documentación oficial de las tecnologías usadas (frontend + backend)
