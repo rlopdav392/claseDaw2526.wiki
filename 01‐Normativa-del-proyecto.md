@@ -104,4 +104,4 @@ Al igual que el anteproyecto, se propone realizarlo en github, haciendo uso de d
 
 5. Mejoras / propuestas en una nueva versión a futuro: dejarlo abierto a nuevas funcionalidades.
 
-6. Bibliografía: enlaces a documentación oficial de las tecnologías usadas (frontend + backend)
+6. Bibliografía: enlaces a documentación oficial de las tecnologías usadas **(frontend + backend)**
