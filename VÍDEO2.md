@@ -12,10 +12,10 @@ La idea es que con el vídeo se pueda corregir la mayoría de rúbricas, entonce
 
 * **Apartado vistas que acceden a datos**: mostrar las vistas que hacéis fetching data que contengan filtros de búsqueda, paginación, mostrar el mensaje de "cargando" si el acceso a backend va lento...
 
-* **Apartado Integración backend / frontend**: **(frontend + backend)** esto es lo único que voy a pedir de código, pues mostrar como los integráis, por ejemplo si hacéis uso de endpoints centralizados con variables de entornos, o axios con base,.. también podéis mostrar aquí código de backend, gestión de esos endpoints desde backend
+* **Apartado Integración backend / frontend**: **(frontend + backend)** pues mostrar desde código como los integráis, por ejemplo si hacéis uso de endpoints centralizados con variables de entornos, o axios con base,.. **también podéis mostrar aquí código de backend, gestión de esos endpoints desde backend**
 
-* **Apartado Seguridad / roles**: **(frontend + backend)**  mostrar cuando te autenticas, que se guarda el token en localstorage/sesionstorage, y algún ejemplo de las rutas restringuidas, que por ejemplo un usuario registrado no pueda acceder al dashboard del admin. Aquí también podéis mostrar algo de código de backend: gestión de ese token sanctum/jwt desde backend
+* **Apartado Seguridad / roles**: **(frontend + backend)**  mostrar cuando te autenticas, que se guarda el token en localstorage/sesionstorage, y algún ejemplo de las rutas restringuidas, que por ejemplo un usuario registrado no pueda acceder al dashboard del admin. **Aquí también podéis mostrar algo de código de backend: gestión de ese token sanctum/jwt desde backend**
 
-* **Apartado Validación formularios**: **(frontend + backend)** mostrar pues algún formulario, poner datos incorrectos adrede, y que se vea que el sistema muestra textos claros de error. Aquí también podrías mostrar algo de código, validación de los campos del formulario desde backend
+* **Apartado Validación formularios**: **(frontend + backend)** mostrar pues algún formulario, poner datos incorrectos adrede, y que se vea que el sistema muestra textos claros de error. **Aquí también podrías mostrar algo de código, validación de los campos del formulario desde backend**
 
 * **Apartado Despliegue** => Y para evaluar la parte de despliegue pues estaría genial que el vídeo esté grabado desde producción y no localhost, simplemente explicar donde habéis desplegado backend, frontend y base de datos y ya.
