@@ -81,7 +81,7 @@ Al igual que el anteproyecto, se propone realizarlo en github, haciendo uso de d
 
 1. Manual de usuario en formato video
 
-2 Enlace a prototipado Figma en alta fidelidad y enlace a url pública donde está colgada vuestra aplicación
+2. Enlace a prototipado Figma en alta fidelidad y enlace a url pública donde está colgada vuestra aplicación
 
 3. Documentación técnica - código (frontend + backend): 
 
