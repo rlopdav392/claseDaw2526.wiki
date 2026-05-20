@@ -16,6 +16,6 @@ La idea es que con el vídeo se pueda corregir la mayoría de rúbricas, entonce
 
 * **Apartado Seguridad / roles**: mostrar cuando te autenticas, que se guarda el token en localstorage/sesionstorage, y algún ejemplo de las rutas restringuidas, que por ejemplo un usuario registrado no pueda acceder al dashboard del admin.
 
-* **Apartado Validación formularios**: mostrar pues algún formulario, poner datos incorrectos adrede, y que se vea que el sistema muestra textos claros de error.
+* **Apartado Validación formularios**: mostrar pues algún formulario, poner datos incorrectos adrede, y que se vea que el sistema muestra textos claros de error. Aquí también podrías mostrar algo de código, para que Antonio vea que hacéis validación desde la parte backend.
 
 * **Apartado Despliegue** => Y para evaluar la parte de despliegue pues estaría genial que el vídeo esté grabado desde producción y no localhost, simplemente explicar donde habéis desplegado backend, frontend y base de datos y ya.
