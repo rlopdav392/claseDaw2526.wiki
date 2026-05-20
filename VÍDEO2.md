@@ -1,5 +1,7 @@
 La idea es que con el vídeo se pueda corregir la mayoría de rúbricas, entonces os pedimos que aparezca lo siguiente:
 
+PRIMERO PRESENTÁIS VUESTRO PROTOTIPO FIGMA Y VUESTRA APLICACIÓN EN PRODUCCIÓN DE LA SIGUIENTE MANERA:
+
 **Las vistas figma para valorar consistencia entre prototipado y aplicación en producción y diseño de la misma**
 
 **Enseñar la aplicación en producción, mostrando el ciclo de vida de cada usuario**
