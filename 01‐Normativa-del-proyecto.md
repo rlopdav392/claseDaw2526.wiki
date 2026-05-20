@@ -93,12 +93,17 @@ Al igual que el anteproyecto, se propone realizarlo en github, haciendo uso de d
 
    **3.4. Funcionalidades a reseñar:** Y luego mencionar aquellas funcionalidades que veáis necesario explicar como se ha llevado a cabo desde el aspecto técnico, os pongo unos ejemplos, **algunos funcionalidades pueden ser puramente de frontend, otras backend y otras podéis explicar tanto como lo habéis llevado a cabo desde la parte backend como desde la parte frontend**
 
-*       **Centralización de los endpoints (frontend)**
-*       **Niveles de persistencia implementados (frontend)**: por ejemplo, el token de usuario si lleva persistencia en localstorage/Sesionstorage
-*       **Fetching data (frontend + backend)**: que librería usáis para el fetching data y como la lleváis a cabo (axios con react query, asinc await,...) Si para ese fething data lleváis a cabo actualización en tiempo real, e incluso podéis explicar los distintos tipos de fetching data que tenéis en backend, unos con token bearer y otros sin token bearer
-*       **Autenticación (frontend + backend)**: cómo se ha llevado la autenticación, ejemplo creación de un JWT (JSON Web Token) y su gestión luego desde frontend almacenándolo o en localstorage si estoy con react o en cookies si estoy con next,...
-*       **Gestión de imágenes (backend)**: cómo gestionáis las imágenes, si usáis un cloud para ello o las almacenáis directamente en la base de datos
-*       ...
+     - **Centralización de los endpoints (frontend)**
+
+     - **Niveles de persistencia implementados (frontend)**: por ejemplo, el token de usuario si lleva persistencia en localstorage/Sesionstorage
+
+     - **Fetching data (frontend + backend)**: que librería usáis para el fetching data y como la lleváis a cabo (axios con react query, asinc await,...) Si para ese fething data lleváis a cabo actualización en tiempo real, e incluso podéis explicar los distintos tipos de fetching data que tenéis en backend, unos con token bearer y otros sin token bearer
+
+     - **Autenticación (frontend + backend)**: cómo se ha llevado la autenticación, ejemplo creación de un JWT (JSON Web Token) y su gestión luego desde frontend almacenándolo o en localstorage si estoy con react o en cookies si estoy con next,...
+
+     - **Gestión de imágenes (backend)**: cómo gestionáis las imágenes, si usáis un cloud para ello o las almacenáis directamente en la base de datos
+
+     - ...
 
 **4. Bitácora del proyecto:** aquí se ha de documentar el proceso, no el resultado, todas las incidencias que se han ido encontrando, cómo se han solucionado, o si no se han solucionado, cómo se ha quedado la cosa; así como también hay que documentar cómo se ha llevado a cabo la planificación y seguimiento del proyecto, si se ha hecho uso de algún aplicativo para la gestión de proyectos como Jira con su metodología ágil, y si se han ido cumpliendo los plazos preplanificados.
 
