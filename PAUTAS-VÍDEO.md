@@ -6,7 +6,7 @@ La idea es que con el vídeo se pueda corregir la mayoría de rúbricas, entonce
 
 * **Aplicativo en producción**: Enseñar la aplicación en producción, mostrando el ciclo de vida de cada usuario
 
-## Y UNA VEZ YA HABÉIS MOSTRADO FIGMA Y VUESTRA APLICAICÓN EN PRODUCCIÓN, YA PASÁIS A PROFUNDIZAR, DENTRO DE VUESTRA APLICACIÓN EN PRODUCCIÓN EN LOS SIGUIENTES APARTADOS:
+## Y UNA VEZ YA HABÉIS MOSTRADO FIGMA Y VUESTRA APLICACIÓN EN PRODUCCIÓN, YA PASÁIS A PROFUNDIZAR, DENTRO DE VUESTRA APLICACIÓN EN PRODUCCIÓN EN LOS SIGUIENTES APARTADOS:
 
 * **Apartado responsive**: Mostrar que vuestro aplicativo en producción es responsive
 
