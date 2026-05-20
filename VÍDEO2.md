@@ -2,20 +2,20 @@ La idea es que con el vídeo se pueda corregir la mayoría de rúbricas, entonce
 
 PRIMERO PRESENTÁIS VUESTRO PROTOTIPO FIGMA Y VUESTRA APLICACIÓN EN PRODUCCIÓN DE LA SIGUIENTE MANERA:
 
-**Las vistas figma para valorar consistencia entre prototipado y aplicación en producción y diseño de la misma**
+* **Las vistas figma para valorar consistencia entre prototipado y aplicación en producción y diseño de la misma**
 
-**Enseñar la aplicación en producción, mostrando el ciclo de vida de cada usuario**
+* **Enseñar la aplicación en producción, mostrando el ciclo de vida de cada usuario**
 
-Y UNA VEZ YA HABÉIS MOSTRADO FIGMA Y VUESTRA APLICAICÓN EN PRODUCCIÓN, YA PASÁIS A PROFUNDIZAR, DENTRO DE VUESTRA APLICACIÓN EN PRODUCCIÓN EN LOS SIGUIENTES ASPECTOS:
+Y UNA VEZ YA HABÉIS MOSTRADO FIGMA Y VUESTRA APLICAICÓN EN PRODUCCIÓN, YA PASÁIS A PROFUNDIZAR, DENTRO DE VUESTRA APLICACIÓN EN PRODUCCIÓN EN LOS SIGUIENTES APARTADOS:
 
-**Mostrar que vuestro aplicativo en producción es responsive**
+* **Apartado responsive**: Mostrar que vuestro aplicativo en producción es responsive
 
-**Acceso a datos**: mostrar las vistas que hacéis fetching data que contengan filtros de búsqueda, paginación, mostrar el mensaje de "cargando" si el acceso a backend va lento...
+* **Apartado vistas que acceden a datos**: mostrar las vistas que hacéis fetching data que contengan filtros de búsqueda, paginación, mostrar el mensaje de "cargando" si el acceso a backend va lento...
 
-**Integración backend / frontend**: esto es lo único que voy a pedir de código, pues mostrar como los integráis, por ejemplo si hacéis uso de endpoints centralizados con variables de entornos, o axios con base,..
+* **Apartado Integración backend / frontend**: esto es lo único que voy a pedir de código, pues mostrar como los integráis, por ejemplo si hacéis uso de endpoints centralizados con variables de entornos, o axios con base,..
 
-**Seguridad / roles**: mostrar cuando te autenticas, que se guarda el token en localstorage/sesionstorage, y algún ejemplo de las rutas restringuidas, que por ejemplo un usuario registrado no pueda acceder al dashboard del admin.
+* **Apartado Seguridad / roles**: mostrar cuando te autenticas, que se guarda el token en localstorage/sesionstorage, y algún ejemplo de las rutas restringuidas, que por ejemplo un usuario registrado no pueda acceder al dashboard del admin.
 
-**Validación formularios**: mostrar pues algún formulario, poner datos incorrectos adrede, y que se vea que el sistema muestra textos claros de error.
+* **Apartado Validación formularios**: mostrar pues algún formulario, poner datos incorrectos adrede, y que se vea que el sistema muestra textos claros de error.
 
-**Despliegue** => Y para evaluar la parte de despliegue pues estaría genial que el vídeo esté grabado desde producción y no localhost, simplemente explicar donde habéis desplegado backend, frontend y base de datos y ya.
+* **Apartado Despliegue** => Y para evaluar la parte de despliegue pues estaría genial que el vídeo esté grabado desde producción y no localhost, simplemente explicar donde habéis desplegado backend, frontend y base de datos y ya.
